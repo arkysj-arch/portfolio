@@ -45,3 +45,4 @@
 | 2026-11-25 | C+O | 오너 PC 망에서 github.io 연결이 끊김(TLS 연결 리셋, github.io 전체) → Vercel 예비 배포 | 대표 주소 https://seongjoyoun-portfolio.vercel.app (arkysj-arch/portfolio 복사본 연결, 공개), github.io는 예비 |
 | 2026-11-25 | C | 메인 주소 끝 `/` 누락 시 보정, 대표 주소 교체(공유 태그·PDF·404·README), `git push` 한 번에 두 저장소 반영 | ✅ |
 
+| 2026-12-01 | C+G | T16 메인 대문(히어로)에 3D 단편 애니메이션 영상(60초): C가 웹용 재인코딩(1080p 25.7MB·720p 5.8MB, faststart)·포스터·근거 6항·지시서, G가 히어로 2단·자동 재생(음소거·반복, 동작 축소/데이터 절약 시 끔)·소리/일시정지 버튼. agy 모델 이름 변경(gemini-4-hydrogen-high) 반영 | ✅ 통과 (왕복 1회, 1차는 모델 이름 오류로 미실행) · 375/768/1280px 넘침 0, 콘솔 오류 0, 링크 120개 깨짐 0 · 배포는 오너 승인 대기 |

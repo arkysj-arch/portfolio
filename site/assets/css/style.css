@@ -1089,3 +1089,26 @@ img, svg {
     gap: 0.5rem;
   }
 }
+
+/* ==========================================================================
+   히어로 영상 (T16)
+   ========================================================================== */
+.hero-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; align-items: center; }
+.hero-text .hero-description { margin-bottom: 2rem; }
+.hero-film { margin: 0; min-width: 0; }
+.hero-film-frame { position: relative; aspect-ratio: 16 / 9; background-color: var(--color-text); border: 1px solid var(--color-border); border-radius: 8px; overflow: hidden; }
+.hero-film-video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero-film-controls { position: absolute; left: 0.75rem; bottom: 0.75rem; display: flex; gap: 0.5rem; }
+.hero-film-controls[hidden] { display: none; }
+.hero-film-btn { min-height: 44px; padding: 0.4rem 1rem; font: inherit; font-size: 0.85rem; font-weight: 600; color: #FFFFFF; background-color: rgba(20, 33, 61, 0.72); border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 999px; cursor: pointer; }
+.hero-film-btn:hover { background-color: rgba(20, 33, 61, 0.9); }
+.hero-film-btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.hero-film-caption { margin-top: 0.9rem; display: flex; flex-direction: column; gap: 0.2rem; }
+.hero-film-title { font-size: 1rem; font-weight: 700; color: var(--color-text); }
+.hero-film-meta { font-size: 0.85rem; font-weight: 600; color: var(--color-accent); }
+.hero-film-story { font-size: 0.9rem; line-height: 1.6; color: var(--color-text); margin: 0.35rem 0 0.25rem; }
+.hero-film-line { font-size: 0.85rem; line-height: 1.55; color: var(--color-muted); margin: 0; }
+.hero-film-line strong { color: var(--color-text); font-weight: 700; margin-right: 0.35rem; }
+@media (min-width: 960px) {
+  .hero-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 3rem; }
+}

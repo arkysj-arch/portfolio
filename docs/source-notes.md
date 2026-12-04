@@ -88,3 +88,13 @@
 ## 5. 이 사이트 자체 (오케스트레이션 사례)
 
 - Claude(지휘)·Gemini CLI(생산)의 지시서 `tasks/`와 보고서 `reports/`가 재료
+
+## 6. 3D 단편 애니메이션 "The Fable of Clawd × SJ SKIN's" (2026-12-01, Claude Code 세션)
+
+- 폴더: `Downloads/claude_animation` (지침 `CLAUDE.md`, 기준 `docs/brief.md`, 마스터 타임라인 `scripts/timeline.py`)
+- [확인] 60초 3D 단편, 24fps. 줄거리: 노트북 채팅창에 엄마 생일 선물과 배송을 부탁하자 Clawd(주황 블록 캐릭터)가 화면 밖으로 나와 Pip(청록 로봇)과 공방에서 SJ SKIN's 피치 세럼을 채워 포장하고, 장난감 트럭·수하물 벨트·비행기를 거쳐 다음 날 아침 엄마 집 창턱에 도착한다
+- [확인] 제작: 2026-12-01 Claude Code로 Blender 5.3 스크립트부터 제작 — 세트 5개(study·workshop·street·transit·moms_house, `sets/*.blend`), Blender 샷 21개 + 엔드 카드(`timeline.py`)
+- [확인] 사운드: 효과음은 BigSoundBank 로열티 프리 녹음(`assets/sfx/CREDITS.md`), 음악은 코드로 만든 오리지널(`scripts/mix.py` "music bed (original)")
+- [확인] 화질: 미리보기 렌더를 드리미나(Dreamina) AI 업스케일로 2560×1440까지 키움(`CLAUDE.md` 9항). 레퍼런스용(비상업) — 오너 확정
+- [확인] 사이트 사본(웹용 재인코딩): `site/assets/video/fable/fable-1080p.mp4`, `fable-720p.mp4`, 포스터 `poster.webp`(A01 타이틀 프레임). 원본 `renders/film_upscaled_2k_share.mp4`는 사이트에 쓰지 않음
+- [미확인] 제작 소요 시간, 비용 — 사이트에 쓰지 않는다

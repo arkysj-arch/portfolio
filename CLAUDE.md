@@ -7,13 +7,13 @@
 
 ## 역할
 - **Claude Code = 지휘·검수.** 기획(오너와 함께), 지시서 작성, 검수, 통합, 한두 줄 수정만 직접 한다.
-- **Gemini(Antigravity CLI `agy`, Gemini 3.8 Flash) = 생산.** 코드·문구 초안·이미지 프롬프트 초안. 규칙은 `GEMINI.md`.
+- **Gemini(Antigravity CLI `agy`, Gemini 4 Hydrogen) = 생산.** 코드·문구 초안·이미지 프롬프트 초안. 규칙은 `GEMINI.md`.
 - 이미지·영상 생성은 Claude가 Ego Lite 브라우저로 한다 (`docs/adr/0004-media-generation.md`).
 
 ## 흐름
 1. 오너와 Claude가 기획 → `SPEC.md` 승인
 2. Claude가 `tasks/T##.md` 작성 → Gemini 실행:
-   `agy -p "GEMINI.md 규칙을 읽고, tasks/T##.md를 그대로 수행하라. 끝나면 reports/T##.md를 써라." --model gemini-3.8-flash-high --mode accept-edits --print-timeout 540s`
+   `agy -p "GEMINI.md 규칙을 읽고, tasks/T##.md를 그대로 수행하라. 끝나면 reports/T##.md를 써라." --model gemini-4-hydrogen-high --mode accept-edits --print-timeout 540s`
    (Gemini CLI는 개인 무료 계정 지원 종료로 사용 불가 — ADR-0003)
 3. Claude가 `SPEC.md` 6항 검수 기준으로 검수 → 통과 / 수정 지시(`tasks/T##-r1.md`)
 4. 같은 작업 수정 3회 초과 → 즉시 오너에게 보고
