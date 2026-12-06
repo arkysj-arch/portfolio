@@ -30,6 +30,7 @@
     <div class="container header-inner">
       <a href="./" class="site-logo">윤성조</a>
       <nav class="site-nav">
+        <a href="#featured">대표 작업</a>
         <a href="#projects">프로젝트</a>
         <a href="#career">경력</a>
         <a href="#contact">연락</a>
@@ -73,6 +74,36 @@
             <p class="hero-film-line"><strong>화질</strong> 드리미나(Dreamina)로 업스케일</p>
           </figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- 대표 작업 섹션 -->
+    <section class="featured-section" id="featured" aria-labelledby="featured-title">
+      <div class="container featured-layout">
+        <a class="featured-media" href="https://perfume-portfolio-lake.vercel.app" target="_blank" rel="noopener">
+          <video id="featured-video" class="featured-video" muted loop playsinline preload="none"
+                 poster="assets/video/perfume/poster.webp"
+                 aria-label="향수 웹사이트를 스크롤하는 모습, 14초 영상">
+            <source src="assets/video/perfume/perfume-tour.mp4" type="video/mp4">
+          </video>
+          <span class="featured-media-hint">사이트에서 직접 스크롤해 보기 ↗</span>
+        </a>
+        <div class="featured-text">
+          <span class="featured-tag">대표 작업 · 새 작업</span>
+          <h2 id="featured-title" class="featured-title">스크롤하면 향수병이 돌아가는 인터랙티브 웹사이트</h2>
+          <p class="featured-desc">Miss Dior Blooming Bouquet를 소재로 한 비상업 콘셉트 작업입니다. 기획과 아트 디렉션은 제가 맡고, 코드와 3D 작업은 Claude Code에게 시켜 3일 만에 공개했습니다.</p>
+          <ul class="featured-facts">
+            <li><strong>제작</strong> 2026-12-02 ~ 12-04 · PC 화면용</li>
+            <li><strong>역할</strong> 기획 · 아트 디렉션 · AI 운용</li>
+            <li><strong>AI 도구</strong> Claude Code · Meshy · Dreamina(Seedance 2.0 Mini)</li>
+            <li><strong>기술</strong> three.js · GSAP ScrollTrigger · Lenis</li>
+          </ul>
+          <div class="featured-actions">
+            <a class="btn featured-btn" href="https://perfume-portfolio-lake.vercel.app" target="_blank" rel="noopener">사이트 열어 보기 ↗</a>
+            <span class="featured-note">PC 화면 권장 · 소리 선택 가능</span>
+          </div>
+          <p class="featured-disclaimer">Dior와 무관한 개인 포트폴리오입니다. 제품과 상표는 해당 브랜드의 것입니다.</p>
+        </div>
       </div>
     </section>
 
@@ -208,5 +239,6 @@
 
   <script src="assets/js/main.js"></script>
   <script src="assets/js/hero-film.js"></script>
+  <script src="assets/js/featured-work.js"></script>
 </body>
 </html>

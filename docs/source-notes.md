@@ -98,3 +98,16 @@
 - [확인] 화질: 미리보기 렌더를 드리미나(Dreamina) AI 업스케일로 2560×1440까지 키움(`CLAUDE.md` 9항). 레퍼런스용(비상업) — 오너 확정
 - [확인] 사이트 사본(웹용 재인코딩): `site/assets/video/fable/fable-1080p.mp4`, `fable-720p.mp4`, 포스터 `poster.webp`(A01 타이틀 프레임). 원본 `renders/film_upscaled_2k_share.mp4`는 사이트에 쓰지 않음
 - [미확인] 제작 소요 시간, 비용 — 사이트에 쓰지 않는다
+
+## 7. 인터랙티브 향수 웹사이트 "Miss Dior Blooming Bouquet" 콘셉트 (2026-12-02 ~ 12-04, Claude Code 세션)
+
+- 폴더: `Downloads/리버스엔지니어링/perfume-portfolio` (기록 `ASSETS.md`, `reviews/realism/README.md`)
+- [확인] 공개 주소: https://perfume-portfolio-lake.vercel.app (Vercel, 검색 노출 차단 noindex 3중)
+- [확인] PC용 스크롤 연동 웹: 스크롤하면 향수병이 돌고 다가오며 장면 6개가 이어지는 1막 + 제작 과정을 보여 주는 2막. 마우스로 병을 좌우로 돌려 볼 수 있다
+- [확인] 역할: 오너 = 기획·아트 디렉션·AI 운용(도구 계정 준비, 지시, 배경음 선택). Claude Code = 코드 작성, 3D 도구 조작·모델 가공, 배경음 합성
+- [확인] 도구: Claude Code, Meshy(사진 → 3D 모양), Tripo(비교용 3D), Dreamina Seedance 2.0 Mini(사진 → 병이 한 바퀴 도는 영상, 1막 병은 이 영상을 116장으로 잘라 보정)
+- [확인] 기술: three.js(3D), GSAP ScrollTrigger·Lenis(스크롤 연동)
+- [확인] 제작 기간 2026-12-02 ~ 2026-12-04 (커밋 36개)
+- [확인] 비상업 콘셉트 작업, Dior와 무관한 개인 포트폴리오. 제품과 상표는 해당 브랜드의 것 — 사이트에 반드시 함께 표기
+- [확인] 사이트 사본: `site/assets/video/perfume/perfume-tour.mp4`(실제 사이트 1막을 스크롤하며 촬영, 1280×800, 14초, 소리 없음), 포스터 `poster.webp`
+- [미확인] 비용, 방문자 수 — 사이트에 쓰지 않는다
