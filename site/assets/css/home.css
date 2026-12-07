@@ -1,0 +1,547 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  background-color: #FBFBFA;
+  color: #1E1E1C;
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #1E1E1C;
+  outline-offset: 4px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+.text-link {
+  color: #1E1E1C;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+.text-link:hover {
+  color: #77756F;
+}
+
+/* 머리글 */
+.site-header {
+  position: static;
+}
+
+.header-inner {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 20px;
+  border-bottom: 1px solid #E4E3DF;
+}
+
+.site-name {
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.4;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 14px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.site-nav a {
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+/* 첫 화면 */
+.hero {
+  padding-top: 40px;
+  padding-bottom: 48px;
+}
+
+.hero-role {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #77756F;
+}
+
+.hero-title {
+  margin: 0 0 28px;
+  max-width: min(100%, 11.5em);
+  font-size: clamp(2.4rem, 6vw, 5.2rem);
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  word-break: keep-all;
+}
+
+.hero-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-intro {
+  margin: 0;
+  max-width: 34em;
+  color: #77756F;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  flex-shrink: 0;
+}
+
+/* 공통 섹션 */
+.section {
+  padding-bottom: 48px;
+}
+
+.section-inner {
+  border-top: 1px solid #E4E3DF;
+  padding-top: 48px;
+}
+
+.section-heading {
+  margin: 0 0 32px;
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  font-weight: 300;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+/* 작업 */
+.media-frame {
+  margin-inline: -20px;
+  width: auto;
+  background-color: #EDE3E1;
+  overflow: hidden;
+}
+
+.media-frame-featured {
+  aspect-ratio: 16 / 10;
+}
+
+.media-frame-16x9 {
+  aspect-ratio: 16 / 9;
+}
+
+.media-frame video,
+.media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.work-featured {
+  padding-bottom: 48px;
+  margin-bottom: 48px;
+  border-bottom: 1px solid #E4E3DF;
+}
+
+.featured-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.work-name {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.work-desc {
+  margin: 0;
+  max-width: 34em;
+  color: #1E1E1C;
+}
+
+.featured-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.work-note {
+  margin: 12px 0 0;
+  max-width: 34em;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #77756F;
+}
+
+.featured-aside .work-note {
+  margin-top: 0;
+}
+
+.work-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 56px;
+}
+
+.work-item .media-frame {
+  margin-bottom: 20px;
+}
+
+.work-link-row {
+  margin: 12px 0 0;
+}
+
+/* 기획 */
+.section-head-split {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.section-head-split .section-heading {
+  margin-bottom: 0;
+}
+
+.section-intro {
+  margin: 0;
+  max-width: 34em;
+  color: #77756F;
+}
+
+.cases-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid #E4E3DF;
+}
+
+.case-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  padding-block: 24px;
+  border-bottom: 1px solid #E4E3DF;
+}
+
+.case-name {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.case-summary {
+  margin: 0;
+  max-width: 34em;
+  color: #1E1E1C;
+}
+
+.case-link {
+  justify-self: start;
+  margin-top: 4px;
+}
+
+/* 숫자와 경력 */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 20px;
+  margin: 0 0 56px;
+}
+
+.metric-item {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.metric-value {
+  margin: 0;
+  font-size: clamp(1.45rem, 4.2vw, 2.5rem);
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  word-break: keep-all;
+}
+
+.metric-label {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #77756F;
+}
+
+.career-table {
+  border-top: 1px solid #E4E3DF;
+}
+
+.career-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding-block: 20px;
+  border-bottom: 1px solid #E4E3DF;
+}
+
+.career-company {
+  font-weight: 600;
+}
+
+.career-role {
+  color: #1E1E1C;
+}
+
+.career-period {
+  font-size: 15px;
+  color: #77756F;
+}
+
+.career-earlier {
+  margin: 24px 0 0;
+  max-width: 34em;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #77756F;
+}
+
+.career-download {
+  margin: 24px 0 0;
+}
+
+/* 연락 & 바닥글 */
+.contact-heading {
+  margin: 0 0 20px;
+  font-size: clamp(1.375rem, 2.8vw, 2.25rem);
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.contact-email-wrap {
+  margin: 0;
+}
+
+.contact-email {
+  display: inline-block;
+  max-width: 100%;
+  font-size: clamp(1.75rem, 6vw, 5.2rem);
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #1E1E1C;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.14em;
+  overflow-wrap: anywhere;
+}
+
+.contact-email:hover {
+  color: #77756F;
+}
+
+.site-footer {
+  padding-bottom: 40px;
+}
+
+.footer-inner {
+  border-top: 1px solid #E4E3DF;
+  padding-top: 24px;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 14px;
+  color: #77756F;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 48px;
+  }
+
+  .header-inner {
+    padding-block: 22px;
+  }
+
+  .site-nav {
+    gap: 28px;
+    font-size: 16px;
+  }
+
+  .hero {
+    padding-top: 56px;
+    padding-bottom: 80px;
+  }
+
+  .hero-role {
+    margin-bottom: 16px;
+  }
+
+  .hero-title {
+    margin-bottom: 36px;
+  }
+
+  .hero-bottom {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+  }
+
+  .section {
+    padding-bottom: 80px;
+  }
+
+  .section-inner {
+    padding-top: 80px;
+  }
+
+  .media-frame {
+    margin-inline: 0;
+  }
+
+  .work-featured {
+    padding-bottom: 80px;
+    margin-bottom: 80px;
+  }
+
+  .featured-caption {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 48px;
+  }
+
+  .featured-aside {
+    align-items: flex-end;
+    text-align: right;
+    max-width: 28em;
+  }
+
+  .work-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+  }
+
+  .section-head-split {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 32px;
+    margin-bottom: 48px;
+  }
+
+  .section-intro {
+    text-align: right;
+  }
+
+  .case-row {
+    grid-template-columns: minmax(14rem, 1.1fr) minmax(0, 2fr) auto;
+    align-items: baseline;
+    gap: 32px;
+    padding-block: 28px;
+  }
+
+  .case-link {
+    justify-self: end;
+    margin-top: 0;
+  }
+
+  .metrics-grid {
+    gap: 40px 32px;
+    margin-bottom: 72px;
+  }
+
+  .career-row {
+    grid-template-columns: minmax(9rem, 1fr) minmax(13rem, 1.4fr) minmax(12rem, 1.2fr);
+    align-items: baseline;
+    gap: 32px;
+    padding-block: 24px;
+  }
+
+  .career-period {
+    text-align: right;
+    font-size: 16px;
+  }
+
+  .career-earlier {
+    margin-top: 32px;
+    max-width: none;
+  }
+
+  .career-download {
+    margin-top: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .metrics-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .metric-value {
+    font-size: 3rem;
+  }
+}

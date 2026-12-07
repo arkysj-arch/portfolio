@@ -5,17 +5,18 @@
   <!-- 주소 끝에 /가 없으면(…/portfolio) 상대 링크가 깨지므로 /를 붙여 다시 연다 -->
   <script>if(!/\/$|\.html$/.test(location.pathname)){location.replace(location.pathname+'/'+location.search+location.hash);}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>윤성조 | AI 팀을 지휘해 이커머스·마케팅 성과를 만드는 총괄</title>
-  <meta name="description" content="뷰티디바이스·화장품 이커머스 17년 실행 경험 위에, AI에게 일을 정의해 시키고 검수하는 방식으로 일합니다.">
-  <meta name="theme-color" content="#F7F4EE">
+  <title>윤성조 | 브랜드·이커머스 총괄</title>
+  <meta name="description" content="뷰티디바이스·화장품 이커머스 17년. 브랜드 런칭부터 공구·홈쇼핑·자사몰까지 매출을 직접 만들어 왔습니다.">
+  <meta name="theme-color" content="#FBFBFA">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="assets/css/home.css">
 
   <!-- og:start -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="윤성조 포트폴리오">
-  <meta property="og:title" content="윤성조 | AI 팀을 지휘해 이커머스·마케팅 성과를 만드는 총괄">
-  <meta property="og:description" content="뷰티디바이스·화장품 이커머스 17년 실행 경험 위에, AI에게 일을 정의해 시키고 검수하는 방식으로 일합니다.">
+  <meta property="og:title" content="윤성조 | 브랜드·이커머스 총괄">
+  <meta property="og:description" content="뷰티디바이스·화장품 이커머스 17년. 브랜드 런칭부터 공구·홈쇼핑·자사몰까지 매출을 직접 만들어 왔습니다.">
   <meta property="og:url" content="https://seongjoyoun-portfolio.vercel.app/">
   <meta property="og:image" content="https://seongjoyoun-portfolio.vercel.app/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -24,14 +25,12 @@
   <!-- og:end -->
 </head>
 <body>
-
-  <!-- 공통 헤더 -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="./" class="site-logo">윤성조</a>
-      <nav class="site-nav">
-        <a href="#featured">대표 작업</a>
-        <a href="#projects">프로젝트</a>
+      <a href="#top" id="top" class="site-name">윤성조</a>
+      <nav class="site-nav" aria-label="주 메뉴">
+        <a href="#work">작업</a>
+        <a href="#cases">기획</a>
         <a href="#career">경력</a>
         <a href="#contact">연락</a>
       </nav>
@@ -39,206 +38,188 @@
   </header>
 
   <main>
-    <!-- 히어로 섹션 -->
-    <section class="hero-section">
-      <div class="container hero-layout">
-        <div class="hero-text">
-          <span class="hero-tag">포트폴리오</span>
-          <h1 class="hero-title">AI 팀을 지휘해 이커머스·마케팅 성과를 만드는 총괄</h1>
-          <p class="hero-description">
-            뷰티디바이스·화장품 이커머스 17년 실행 경험 위에, AI에게 일을 정의해 시키고 검수하는 방식으로 일합니다.
-          </p>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-role">브랜드·이커머스 총괄</p>
+        <h1 class="hero-title">팔리는 이야기를 기획하고, AI로 빠르게 만듭니다.</h1>
+        <div class="hero-bottom">
+          <p class="hero-intro">뷰티디바이스·화장품 이커머스 17년. 브랜드 런칭부터 공구·홈쇼핑·자사몰까지 매출을 직접 만들어 왔습니다.</p>
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">연락하기</a>
+            <a href="#work" class="text-link">작업 보기</a>
+            <a href="mailto:ganziskin@gmail.com" class="text-link">이메일 보내기</a>
           </div>
         </div>
-        <figure class="hero-film">
-          <div class="hero-film-frame">
-            <video id="hero-film-video" class="hero-film-video" muted loop playsinline controls preload="none"
-                   poster="assets/video/fable/poster.webp"
-                   aria-label="3D 단편 애니메이션 The Fable of Clawd × SJ SKIN's, 60초">
-              <source src="assets/video/fable/fable-1080p.mp4" type="video/mp4" media="(min-width: 768px)">
-              <source src="assets/video/fable/fable-720p.mp4" type="video/mp4">
+      </div>
+    </section>
+
+    <section id="work" class="section work-section" aria-labelledby="work-title">
+      <div class="container section-inner">
+        <h2 id="work-title" class="sr-only">작업</h2>
+
+        <article class="work-featured">
+          <div class="media-frame media-frame-featured">
+            <video
+              muted
+              loop
+              playsinline
+              preload="none"
+              data-autoplay
+              poster="assets/video/perfume/poster.webp"
+              aria-label="스크롤하면 향수병이 돌아가는 웹사이트"
+            >
+              <source src="assets/video/perfume/perfume-tour.mp4" type="video/mp4">
             </video>
-            <div class="hero-film-controls" hidden>
-              <button type="button" class="hero-film-btn" data-action="sound" aria-pressed="false">소리 켜기</button>
-              <button type="button" class="hero-film-btn" data-action="play">일시정지</button>
+          </div>
+          <div class="featured-caption">
+            <div class="featured-main">
+              <h3 class="work-name">스크롤하면 향수병이 돌아가는 웹사이트</h3>
+              <p class="work-desc">Miss Dior Blooming Bouquet를 소재로 한 콘셉트 사이트. 기획과 아트 디렉션을 맡아 3일 만에 공개했습니다.</p>
+            </div>
+            <div class="featured-aside">
+              <a href="https://perfume-portfolio-lake.vercel.app" target="_blank" rel="noopener" class="text-link">사이트 열어 보기 <span aria-hidden="true">↗</span></a>
+              <p class="work-note">비상업 개인 작업입니다. Dior와 무관하며 제품과 상표는 해당 브랜드의 것입니다.</p>
             </div>
           </div>
-          <figcaption class="hero-film-caption">
-            <strong class="hero-film-title">The Fable of Clawd × SJ SKIN's</strong>
-            <span class="hero-film-meta">60초 3D 단편 애니메이션 · 레퍼런스용(비상업)</span>
-            <p class="hero-film-story">엄마 생일 선물을 부탁하는 한 줄에 Clawd와 Pip이 세럼을 채워 포장하고, 다음 날 아침 엄마 집 창턱까지 배달하는 이야기</p>
-            <p class="hero-film-line"><strong>제작 방식</strong> Claude Code로 Blender 5.3 스크립트부터 제작 (세트 5개 · 21샷, 2026-12-01)</p>
-            <p class="hero-film-line"><strong>사운드</strong> BigSoundBank 로열티 프리 녹음 + 코드로 만든 오리지널 음악</p>
-            <p class="hero-film-line"><strong>화질</strong> 드리미나(Dreamina)로 업스케일</p>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
+        </article>
 
-    <!-- 대표 작업 섹션 -->
-    <section class="featured-section" id="featured" aria-labelledby="featured-title">
-      <div class="container featured-layout">
-        <a class="featured-media" href="https://perfume-portfolio-lake.vercel.app" target="_blank" rel="noopener">
-          <video id="featured-video" class="featured-video" muted loop playsinline preload="none"
-                 poster="assets/video/perfume/poster.webp"
-                 aria-label="향수 웹사이트를 스크롤하는 모습, 14초 영상">
-            <source src="assets/video/perfume/perfume-tour.mp4" type="video/mp4">
-          </video>
-          <span class="featured-media-hint">사이트에서 직접 스크롤해 보기 ↗</span>
-        </a>
-        <div class="featured-text">
-          <span class="featured-tag">대표 작업 · 새 작업</span>
-          <h2 id="featured-title" class="featured-title">스크롤하면 향수병이 돌아가는 인터랙티브 웹사이트</h2>
-          <p class="featured-desc">Miss Dior Blooming Bouquet를 소재로 한 비상업 콘셉트 작업입니다. 기획과 아트 디렉션은 제가 맡고, 코드와 3D 작업은 Claude Code에게 시켜 3일 만에 공개했습니다.</p>
-          <ul class="featured-facts">
-            <li><strong>제작</strong> 2026-12-02 ~ 12-04 · PC 화면용</li>
-            <li><strong>역할</strong> 기획 · 아트 디렉션 · AI 운용</li>
-            <li><strong>AI 도구</strong> Claude Code · Meshy · Dreamina(Seedance 2.0 Mini)</li>
-            <li><strong>기술</strong> three.js · GSAP ScrollTrigger · Lenis</li>
-          </ul>
-          <div class="featured-actions">
-            <a class="btn featured-btn" href="https://perfume-portfolio-lake.vercel.app" target="_blank" rel="noopener">사이트 열어 보기 ↗</a>
-            <span class="featured-note">PC 화면 권장 · 소리 선택 가능</span>
-          </div>
-          <p class="featured-disclaimer">Dior와 무관한 개인 포트폴리오입니다. 제품과 상표는 해당 브랜드의 것입니다.</p>
+        <div class="work-pair">
+          <article class="work-item">
+            <div class="media-frame media-frame-16x9">
+              <video
+                muted
+                loop
+                playsinline
+                controls
+                preload="none"
+                data-autoplay
+                poster="assets/video/fable/poster.webp"
+                aria-label="The Fable of Clawd × SJ SKIN's"
+              >
+                <source src="assets/video/fable/fable-720p.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3 class="work-name">The Fable of Clawd × SJ SKIN's</h3>
+            <p class="work-desc">선물을 부탁하는 한 줄이 다음 날 아침 엄마 집 창턱에 닿기까지. 세럼 하나를 60초 이야기로 만들었습니다.</p>
+            <p class="work-note">레퍼런스용 비상업 작업</p>
+          </article>
+
+          <article class="work-item">
+            <div class="media-frame media-frame-16x9">
+              <img
+                src="assets/video/shortform/dalba-poster.webp"
+                alt="20초 제품 광고 3편"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="work-name">20초 제품 광고 3편</h3>
+            <p class="work-desc">AI로 만든 화장품 광고 영상. 영상마다 제작 방식과 판단을 기록했습니다.</p>
+            <p class="work-link-row">
+              <a href="cases/shortform/" class="text-link">영상 보기</a>
+            </p>
+            <p class="work-note">브랜드와 무관한 비공식 포트폴리오용 작업</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 핵심 숫자 섹션 -->
-    <section class="metrics-section">
-      <div class="container">
-        <div class="metrics-grid">
-          <!-- 핵심 숫자 1 -->
-          <div class="metric-card">
-            <div class="metric-value">17<span class="highlight">년 차</span></div>
-            <div class="metric-title">이커머스 사업 리더</div>
-            <div class="metric-desc">뷰티디바이스·화장품 분야 17년 차, 팀장급 10년 이상의 실전 사업 총괄 경험</div>
-          </div>
-          <!-- 핵심 숫자 2 -->
-          <div class="metric-card">
-            <div class="metric-value">2.2<span class="highlight">배</span></div>
-            <div class="metric-title">루킨스 연매출 성장</div>
-            <div class="metric-desc">연매출 25억(2023) &rarr; 54억(2024)</div>
-          </div>
-          <!-- 핵심 숫자 3 -->
-          <div class="metric-card">
-            <div class="metric-value">직접<span class="highlight">구축</span></div>
-            <div class="metric-title">AI 마케팅 자동화 도구</div>
-            <div class="metric-desc">필요한 도구를 직접 기획하고 AI에게 만들게 해 테스트까지 (2025.10~)</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- AI 프로젝트 카드 섹션 -->
-    <section class="projects-section" id="projects">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-label">AI 프로젝트</div>
-          <h2 class="section-title">AI 프로젝트 케이스</h2>
-          <p class="section-subtitle">현장 문제를 해결하기 위해 AI를 지휘하고 검증한 도구 및 시스템 목록입니다.</p>
+    <span id="projects" aria-hidden="true"></span>
+    <section id="cases" class="section cases-section" aria-labelledby="cases-title">
+      <div class="container section-inner">
+        <div class="section-head-split">
+          <h2 id="cases-title" class="section-heading">이렇게 판단합니다</h2>
+          <p class="section-intro">문제를 정하고, 기준을 세우고, 작동하는 도구로 만들어 확인했습니다.</p>
         </div>
 
-        <div id="project-list" class="card-grid">
-          <!-- JS 미작동 환경 대응 초기 마크업 (main.js에서 동적 재렌더링 지원) -->
-          <a href="cases/influencer/" class="project-card">
-            <div class="card-top">
-              <span class="card-num">01</span>
-              <span class="badge badge-prototype">프로토타입</span>
-            </div>
-            <h3 class="card-title">인플루언서 제안 자동화</h3>
-            <p class="card-summary">팔로워 수 대신 '구매 문의 댓글 비율'로 후보 선별부터 제안·출고까지 자동화</p>
-            <div class="card-footer">
-              <span class="card-link-text">케이스 보기 &rarr;</span>
-            </div>
-          </a>
+        <ul class="cases-list">
+          <li class="case-row">
+            <h3 class="case-name">인플루언서 공구 후보 선별</h3>
+            <p class="case-summary">팔로워 수가 아니라 '구매 문의 댓글 비율'로 공구 후보를 고릅니다.</p>
+            <a href="cases/influencer/" class="text-link case-link">케이스 보기</a>
+          </li>
+          <li class="case-row">
+            <h3 class="case-name">상세페이지 제작기 SJ 프루프</h3>
+            <p class="case-summary">받지 않은 사실은 쓰지 않고, 수치마다 시험 조건을 붙입니다.</p>
+            <a href="cases/sj-proof/" class="text-link case-link">케이스 보기</a>
+          </li>
+          <li class="case-row">
+            <h3 class="case-name">검색 유입 진단 SJ RANK</h3>
+            <p class="case-summary">점검 결과를 나열하지 않고, 무엇부터 할지 90일 실행 플랜으로 정리합니다.</p>
+            <a href="cases/sj-rank/" class="text-link case-link">케이스 보기</a>
+          </li>
+          <li class="case-row">
+            <h3 class="case-name">이 사이트를 만든 방식</h3>
+            <p class="case-summary">제가 정하고 AI가 만들고, 검수로 걸러 낸 과정을 기록했습니다.</p>
+            <a href="cases/orchestration/" class="text-link case-link">케이스 보기</a>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-          <div class="project-card inactive" aria-disabled="true">
-            <div class="card-top">
-              <span class="card-num">02</span>
-              <span class="badge badge-prototype">프로토타입</span>
-            </div>
-            <h3 class="card-title">SJ 프루프</h3>
-            <p class="card-summary">받지 않은 사실은 쓰지 않고 설득 장치 16종으로 조립하는 AI 상세페이지 제작기</p>
-            <div class="card-footer">
-              <span class="card-link-text disabled">케이스 준비 중</span>
-            </div>
+    <section id="career" class="section career-section" aria-labelledby="career-title">
+      <div class="container section-inner">
+        <h2 id="career-title" class="section-heading">만들어 온 매출</h2>
+
+        <dl class="metrics-grid">
+          <div class="metric-item">
+            <dt class="metric-label">루킨스 연매출 (2023 → 2024)</dt>
+            <dd class="metric-value">25억 → 54억</dd>
           </div>
-
-          <div class="project-card inactive" aria-disabled="true">
-            <div class="card-top">
-              <span class="card-num">03</span>
-              <span class="badge badge-prototype">프로토타입</span>
-            </div>
-            <h3 class="card-title">SJ RANK</h3>
-            <p class="card-summary">진단에서 끝내지 않고 90일 실행 플랜까지 제시하는 B2B SEO 진단·실행 대시보드</p>
-            <div class="card-footer">
-              <span class="card-link-text disabled">케이스 준비 중</span>
-            </div>
+          <div class="metric-item">
+            <dt class="metric-label">메가 인플루언서 공구 2건 (GMV)</dt>
+            <dd class="metric-value">약 36억</dd>
           </div>
-
-          <div class="project-card inactive" aria-disabled="true">
-            <div class="card-top">
-              <span class="card-num">04</span>
-              <span class="badge badge-wip">진행 중</span>
-            </div>
-            <h3 class="card-title">숏폼 영상 생성기</h3>
-            <p class="card-summary">원작을 베끼지 않고 컷·자막·사운드 구조만 학습해 A/B 테스트 소재를 제작하는 생성기</p>
-            <div class="card-footer">
-              <span class="card-link-text disabled">케이스 준비 중</span>
-            </div>
+          <div class="metric-item">
+            <dt class="metric-label">자사몰 ROAS</dt>
+            <dd class="metric-value">600% → 1,000%</dd>
           </div>
+          <div class="metric-item">
+            <dt class="metric-label">생성형 AI 소재 사내 제작 체계로 매주 A/B 테스트한 광고 소재</dt>
+            <dd class="metric-value">주 20~30개</dd>
+          </div>
+        </dl>
 
-          <div class="project-card inactive" aria-disabled="true">
-            <div class="card-top">
-              <span class="card-num">05</span>
-              <span class="badge badge-prototype">프로토타입</span>
-            </div>
-            <h3 class="card-title">오케스트레이션</h3>
-            <p class="card-summary">Claude 지휘와 Gemini 제작으로 이 포트폴리오 웹사이트를 구축한 AI 협업 방식</p>
-            <div class="card-footer">
-              <span class="card-link-text disabled">케이스 준비 중</span>
-            </div>
+        <div class="career-table" role="region" aria-label="주요 경력">
+          <div class="career-row">
+            <div class="career-company">엘루오</div>
+            <div class="career-role">상품기획마케팅 · 차장</div>
+            <div class="career-period">2025.06 ~ 2026.10</div>
+          </div>
+          <div class="career-row">
+            <div class="career-company">모스트엑스</div>
+            <div class="career-role">온라인사업팀 · 부장/팀장</div>
+            <div class="career-period">2022.04 ~ 2025.02</div>
+          </div>
+          <div class="career-row">
+            <div class="career-company">두리화장품</div>
+            <div class="career-role">온라인영업팀 · 차장/팀장</div>
+            <div class="career-period">2013.11 ~ 2019.06, 2020.03 ~ 2020.10</div>
           </div>
         </div>
+
+        <p class="career-earlier">그 밖의 경력 (2006 ~ 2020): 수입 화장품 벤더, 쇼핑몰 오픈·운영, 온라인 채널 영업</p>
+
+        <p class="career-download">
+          <a href="assets/pdf/yoon-seongjo-portfolio.pdf" class="text-link" download>포트폴리오 PDF 내려받기</a>
+        </p>
       </div>
     </section>
 
-    <!-- 경력 요약 섹션 -->
-    <section class="career-section" id="career">
-      <div class="container" id="career-container">
-        <!-- JS에서 동적 렌더링 -->
-      </div>
-    </section>
-
-    <!-- 그 밖의 작업 섹션 -->
-    <section class="others-section" id="others">
-      <div class="container" id="others-container">
-        <!-- JS에서 동적 렌더링 -->
-      </div>
-    </section>
-
-    <!-- 연락 섹션 -->
-    <section class="contact-section" id="contact">
-      <div class="container" id="contact-container">
-        <!-- JS에서 동적 렌더링 -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+      <div class="container section-inner">
+        <h2 id="contact-title" class="contact-heading">함께 일할 브랜드를 찾고 있습니다.</h2>
+        <p class="contact-email-wrap">
+          <a href="mailto:ganziskin@gmail.com" class="contact-email">ganziskin@gmail.com</a>
+        </p>
       </div>
     </section>
   </main>
 
-  <!-- 푸터 -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-copy">&copy; 2026 윤성조.</div>
-      <div class="footer-contact">연락처: <strong><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></strong></div>
+      <p class="footer-copy">© 2026 윤성조</p>
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/hero-film.js"></script>
-  <script src="assets/js/featured-work.js"></script>
+  <script src="assets/js/home.js"></script>
 </body>
 </html>
