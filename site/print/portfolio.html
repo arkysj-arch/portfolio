@@ -2,656 +2,367 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
   <title>윤성조 포트폴리오 (PDF 인쇄용)</title>
+  <!-- 문구 근거: tasks/T18-content.md(메인 문구), site/data/career.json(경력), docs/source-notes.md -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <style>
-    /* ==========================================================================
-       인쇄 및 레이아웃 기본 설정 (A4 세로, 여백 14mm)
-       ========================================================================== */
-    @page {
-      size: A4 portrait;
-      margin: 14mm;
-    }
-
-    :root {
-      --color-bg: #F7F4EE;
-      --color-text: #14213D;
-      --color-muted: #5B6475;
-      --color-border: #E2DDD3;
-      --color-accent: #C8553D;
-      --color-card-bg: #FFFFFF;
-      --color-badge-bg: #EAE6DE;
-      --color-accent-soft: rgba(200, 85, 61, 0.08);
-      --font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #FFFFFF; }
     body {
-      font-family: var(--font-family);
-      font-size: 12px;
-      line-height: 1.5;
-      color: var(--color-text);
-      background-color: #EDEAE3;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      word-break: keep-all;
-      overflow-wrap: break-word;
+      color: #1E1E1C;
+      font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      font-size: 11.5px;
+      line-height: 1.6;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
+    a { color: inherit; text-decoration: none; }
 
-    /* 화면 미리보기 (A4 용지 규격 210mm x 297mm) */
     .page {
       width: 210mm;
       height: 297mm;
-      margin: 20px auto;
-      padding: 14mm;
-      background-color: var(--color-bg);
-      box-shadow: 0 4px 20px rgba(20, 33, 61, 0.12);
-      box-sizing: border-box;
-      position: relative;
+      padding: 15mm 16mm 12mm;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
       overflow: hidden;
     }
+    .page:last-child { page-break-after: auto; break-after: auto; }
+    .page-body { flex: 1; }
 
-    /* 인쇄 모드 최적화 (2쪽 고정 및 여백 일치) */
-    @media print {
-      body {
-        background-color: transparent !important;
-        margin: 0 !important;
-        padding: 0 !important;
-      }
-
-      .page {
-        width: 100% !important;
-        height: 269mm !important;
-        max-height: 269mm !important;
-        margin: 0 !important;
-        padding: 0 !important;
-        box-shadow: none !important;
-        background-color: var(--color-bg) !important;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-
-      .page-1 {
-        page-break-after: always !important;
-        break-after: page !important;
-      }
-
-      .page-2 {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-    }
-
-    /* ==========================================================================
-       공통 컴포넌트
-       ========================================================================== */
-    .page-content {
-      flex: 1 1 auto;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .badge {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 9999px;
-      line-height: 1.3;
-      letter-spacing: -0.01em;
-      background-color: var(--color-badge-bg);
-      color: var(--color-text);
-      border: 1px solid var(--color-border);
-    }
-
-    .page-footer {
-      flex: 0 0 auto;
-      padding-top: 8px;
-      border-top: 1px solid var(--color-border);
-      font-size: 10px;
-      color: var(--color-muted);
+    /* 머리글 */
+    .top {
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: baseline;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #E4E3DF;
     }
+    .top-name { font-size: 14px; font-weight: 600; }
+    .top-meta { font-size: 10.5px; color: #77756F; }
+    .top-meta a { color: #1E1E1C; }
+    .top-meta span + span::before { content: "·"; margin: 0 7px; color: #B9B7B1; }
 
-    /* ==========================================================================
-       1쪽 — 요약 (Header, Summary, Highlights, Jobs, Earlier)
-       ========================================================================== */
-    /* 헤더 */
-    .profile-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      padding-bottom: 12px;
-      border-bottom: 2px solid var(--color-text);
-      margin-bottom: 12px;
-    }
-
-    .profile-title-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-
-    .profile-name {
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      color: var(--color-text);
-      line-height: 1.1;
-    }
-
-    .profile-positioning {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--color-accent);
+    /* 첫 화면 */
+    .hero { padding: 13mm 0 10mm; }
+    .hero-role { font-size: 11px; color: #77756F; margin-bottom: 10px; }
+    .hero-title {
+      font-size: 34px;
+      font-weight: 300;
+      line-height: 1.25;
       letter-spacing: -0.02em;
-    }
-
-    .profile-meta {
-      text-align: right;
-      font-size: 11px;
-      color: var(--color-muted);
-      line-height: 1.5;
-    }
-
-    .profile-meta strong {
-      color: var(--color-text);
-    }
-
-    /* 서머리 상자 */
-    .summary-box {
-      background-color: var(--color-card-bg);
-      border: 1px solid var(--color-border);
-      border-left: 3px solid var(--color-accent);
-      border-radius: 4px;
-      padding: 10px 12px;
-      font-size: 12px;
-      line-height: 1.55;
-      color: var(--color-text);
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-
-    /* 핵심 지표 5개 타일 */
-    .highlights-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 7px;
       margin-bottom: 14px;
     }
-
-    .highlight-card {
-      background-color: var(--color-card-bg);
-      border: 1px solid var(--color-border);
-      border-radius: 4px;
-      padding: 8px 7px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-    }
-
-    .highlight-value {
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--color-text);
-      line-height: 1.2;
-      margin-bottom: 4px;
-      letter-spacing: -0.03em;
-    }
-
-    .highlight-label {
-      font-size: 9.5px;
-      color: var(--color-muted);
-      line-height: 1.35;
-    }
+    .hero-intro { font-size: 13px; color: #1E1E1C; max-width: 165mm; }
 
     /* 섹션 제목 */
-    .section-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 8px;
-    }
-
-    .section-title {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: var(--color-text);
-      letter-spacing: -0.02em;
-    }
-
-    .section-divider {
-      flex: 1;
-      height: 1px;
-      background-color: var(--color-border);
-    }
-
-    /* 경력 3개사 목록 */
-    .jobs-list {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-      margin-bottom: 11px;
-    }
-
-    .job-card {
-      background-color: var(--color-card-bg);
-      border: 1px solid var(--color-border);
-      border-radius: 4px;
-      padding: 9px 12px;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-
-    .job-header {
+    .section { margin-top: 7mm; }
+    .section:first-child { margin-top: 0; }
+    .section-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 5px;
-      padding-bottom: 4px;
-      border-bottom: 1px dashed var(--color-border);
+      gap: 16px;
+      margin-bottom: 12px;
     }
+    .section-title {
+      font-size: 20px;
+      font-weight: 300;
+      letter-spacing: -0.01em;
+    }
+    .section-intro { font-size: 10.5px; color: #77756F; }
 
-    .job-title-group {
-      display: flex;
+    /* 숫자 */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      column-gap: 18px;
+      row-gap: 14px;
+    }
+    .metric { border-top: 1px solid #1E1E1C; padding-top: 8px; }
+    .metric-value {
+      font-size: 22px;
+      font-weight: 300;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .metric-label { font-size: 10px; color: #77756F; margin-top: 4px; }
+
+    /* 경력 */
+    .job { border-top: 1px solid #E4E3DF; padding: 10px 0 9px; }
+    .job:last-of-type { border-bottom: 1px solid #E4E3DF; }
+    .job-head {
+      display: grid;
+      grid-template-columns: 30mm 1fr auto;
+      gap: 12px;
       align-items: baseline;
-      gap: 8px;
     }
-
-    .job-company {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: var(--color-text);
-    }
-
-    .job-role {
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--color-muted);
-    }
-
-    .job-period {
-      font-size: 10.5px;
-      font-weight: 600;
-      color: var(--color-muted);
-    }
-
+    .job-company { font-size: 13px; font-weight: 600; }
+    .job-role { font-size: 11px; color: #1E1E1C; }
+    .job-period { font-size: 10px; color: #77756F; white-space: nowrap; }
     .job-points {
       list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
+      margin: 5px 0 0 calc(30mm + 12px);
     }
-
     .job-points li {
-      font-size: 11px;
-      line-height: 1.45;
-      color: var(--color-text);
       position: relative;
       padding-left: 11px;
+      font-size: 10.5px;
+      line-height: 1.6;
     }
-
     .job-points li::before {
-      content: "•";
+      content: "";
       position: absolute;
       left: 0;
-      top: -1px;
-      color: var(--color-accent);
-      font-weight: 800;
-      font-size: 12px;
+      top: 0.75em;
+      width: 4px;
+      height: 1px;
+      background: #77756F;
     }
+    .earlier { font-size: 10px; color: #77756F; margin-top: 9px; }
 
-    /* 이전 경력 */
-    .earlier-box {
-      background-color: var(--color-card-bg);
-      border: 1px solid var(--color-border);
-      border-radius: 4px;
-      padding: 7px 11px;
-      font-size: 10.5px;
-      line-height: 1.4;
-      color: var(--color-muted);
-      break-inside: avoid;
-      page-break-inside: avoid;
+    /* 작업 */
+    .works {
+      display: grid;
+      grid-template-columns: 1.75fr 1fr;
+      gap: 16px;
     }
-
-    .earlier-label {
-      font-weight: 700;
-      color: var(--color-text);
-      margin-right: 4px;
+    .works-side { display: flex; flex-direction: column; gap: 12px; }
+    .work-img {
+      width: 100%;
+      display: block;
+      background: #EDE3E1;
+      object-fit: cover;
     }
+    .work-img-16x10 { aspect-ratio: 16 / 10; }
+    .work-img-16x9 { aspect-ratio: 16 / 9; }
+    .work-name { font-size: 12.5px; font-weight: 600; margin-top: 7px; }
+    .work-feature .work-name { font-size: 14px; }
+    .work-desc { font-size: 10.5px; margin-top: 2px; }
+    .work-link { font-size: 10px; margin-top: 3px; text-decoration: underline; text-underline-offset: 2px; display: inline-block; }
+    .work-note { font-size: 9px; color: #77756F; margin-top: 3px; }
 
-    /* ==========================================================================
-       2쪽 — AI 프로젝트 5개
-       ========================================================================== */
-    .projects-header {
-      margin-bottom: 8px;
+    /* 기획(케이스) */
+    .case {
+      display: grid;
+      grid-template-columns: 44mm 1fr;
+      gap: 14px;
+      border-top: 1px solid #E4E3DF;
+      padding: 7px 0;
     }
+    .case:last-of-type { border-bottom: 1px solid #E4E3DF; }
+    .case-name { font-size: 12.5px; font-weight: 600; line-height: 1.4; }
+    .case-summary { font-size: 11px; }
+    .case-facts { font-size: 10px; color: #77756F; margin-top: 3px; }
+    .case-facts span + span::before { content: "·"; margin: 0 6px; color: #B9B7B1; }
+    .case-link { font-size: 10px; margin-top: 3px; display: inline-block; text-decoration: underline; text-underline-offset: 2px; }
 
-    .projects-list {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-
-    .project-item {
-      background-color: var(--color-card-bg);
-      border: 1px solid var(--color-border);
-      border-radius: 4px;
-      padding: 8px 11px;
-      break-inside: avoid;
-      page-break-inside: avoid;
-      display: flex;
-      flex-direction: column;
-      gap: 3.5px;
-    }
-
-    .project-top {
+    /* 연락 */
+    .contact {
+      margin-top: 7mm;
+      padding-top: 10px;
+      border-top: 1px solid #1E1E1C;
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: baseline;
     }
+    .contact-title { font-size: 20px; font-weight: 300; letter-spacing: -0.01em; }
+    .contact-email { font-size: 15px; font-weight: 600; }
 
-    .project-title-wrap {
+    /* 바닥글 */
+    .foot {
       display: flex;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .project-num {
-      font-size: 10px;
-      font-weight: 800;
-      color: var(--color-accent);
-    }
-
-    .project-title {
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--color-text);
-      letter-spacing: -0.02em;
-    }
-
-    .project-summary {
-      font-size: 11px;
-      line-height: 1.4;
-      color: var(--color-text);
-    }
-
-    .project-results {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 5px;
-      margin-top: 1px;
-    }
-
-    .result-chip {
-      background-color: var(--color-accent-soft);
-      border: 1px solid rgba(200, 85, 61, 0.2);
-      border-radius: 3px;
-      padding: 1.5px 6px;
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--color-accent);
-      line-height: 1.3;
-    }
-
-    .project-note {
-      font-size: 9.5px;
-      color: var(--color-muted);
-      line-height: 1.3;
-      margin-top: 0.5px;
-    }
-
-    .project-link-line {
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--color-accent);
-      margin-top: 1px;
+      justify-content: space-between;
+      font-size: 9px;
+      color: #77756F;
+      padding-top: 8px;
+      border-top: 1px solid #E4E3DF;
     }
   </style>
 </head>
 <body>
 
-  <!-- ==========================================================================
-       1쪽 — 요약 (A4 세로)
-       ========================================================================== -->
-  <div class="page page-1">
-    <div class="page-content">
-      
-      <!-- 1. 헤더: 이름, 한 줄 포지셔닝, 이메일, 사이트 주소 자리 -->
-      <header class="profile-header">
-        <div class="profile-title-wrap">
-          <h1 class="profile-name">윤성조</h1>
-          <div class="profile-positioning">AI 팀을 지휘해 이커머스·마케팅 성과를 만드는 총괄</div>
-        </div>
-        <div class="profile-meta">
-          <div>이메일: <strong>ganziskin@gmail.com</strong></div>
-          <div>사이트: <strong>seongjoyoun-portfolio.vercel.app</strong></div>
-        </div>
-      </header>
-
-      <!-- 2. summary -->
-      <div class="summary-box">
-        뷰티디바이스·화장품 브랜드의 런칭부터 공구·홈쇼핑·D2C·해외 채널까지 직접 매출을 만들어 온 17년 차 이커머스 사업 리더
+  <!-- 1쪽: 소개·매출·경력 -->
+  <div class="page">
+    <header class="top">
+      <div class="top-name">윤성조</div>
+      <div class="top-meta">
+        <span><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></span>
+        <span><a href="https://seongjoyoun-portfolio.vercel.app/">seongjoyoun-portfolio.vercel.app</a></span>
       </div>
+    </header>
 
-      <!-- 3. highlights 5개 숫자 타일 -->
-      <div class="highlights-grid">
-        <div class="highlight-card">
-          <div class="highlight-value">25억 → 54억</div>
-          <div class="highlight-label">루킨스 연매출 (2023 → 2024)</div>
-        </div>
-        <div class="highlight-card">
-          <div class="highlight-value">약 36억</div>
-          <div class="highlight-label">메가 인플루언서 공구 2건 (GMV)</div>
-        </div>
-        <div class="highlight-card">
-          <div class="highlight-value">약 30억</div>
-          <div class="highlight-label">헤어랩 출시 4개월 누적 매출 (홈쇼핑 20억 포함)</div>
-        </div>
-        <div class="highlight-card">
-          <div class="highlight-value">600% → 1,000%</div>
-          <div class="highlight-label">자사몰 ROAS</div>
-        </div>
-        <div class="highlight-card">
-          <div class="highlight-value">28%</div>
-          <div class="highlight-label">3PL 도입 건당 물류비 절감</div>
-        </div>
-      </div>
+    <div class="page-body">
+      <section class="hero">
+        <p class="hero-role">브랜드·이커머스 총괄</p>
+        <h1 class="hero-title">팔리는 이야기를 기획하고,<br>AI로 빠르게 만듭니다.</h1>
+        <p class="hero-intro">뷰티디바이스·화장품 이커머스 17년. 브랜드 런칭부터 공구·홈쇼핑·자사몰까지 매출을 직접 만들어 왔습니다.</p>
+      </section>
 
-      <!-- 4. 경력 3개사 (회사·역할·기간·핵심 2줄씩) -->
-      <div class="section-title-wrap">
-        <h2 class="section-title">주요 경력</h2>
-        <div class="section-divider"></div>
-      </div>
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">만들어 온 매출</h2>
+        </div>
+        <div class="metrics">
+          <div class="metric"><div class="metric-value">25억 → 54억</div><div class="metric-label">루킨스 연매출 (2023 → 2024)</div></div>
+          <div class="metric"><div class="metric-value">약 36억</div><div class="metric-label">메가 인플루언서 공구 2건 (GMV)</div></div>
+          <div class="metric"><div class="metric-value">약 30억</div><div class="metric-label">헤어랩 출시 4개월 누적 매출 (홈쇼핑 20억 포함)</div></div>
+          <div class="metric"><div class="metric-value">600% → 1,000%</div><div class="metric-label">자사몰 ROAS</div></div>
+          <div class="metric"><div class="metric-value">주 20~30개</div><div class="metric-label">생성형 AI 소재 사내 제작 체계로 매주 A/B 테스트한 광고 소재</div></div>
+          <div class="metric"><div class="metric-value">28%</div><div class="metric-label">3PL 도입 건당 물류비 절감</div></div>
+        </div>
+      </section>
 
-      <div class="jobs-list">
-        <!-- 1) 엘루오 -->
-        <article class="job-card">
-          <div class="job-header">
-            <div class="job-title-group">
-              <span class="job-company">엘루오</span>
-              <span class="job-role">상품기획마케팅 · 차장</span>
-            </div>
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">경력</h2>
+        </div>
+
+        <article class="job">
+          <div class="job-head">
+            <span class="job-company">엘루오</span>
+            <span class="job-role">상품기획마케팅 · 차장</span>
             <span class="job-period">2025.06 ~ 2026.10</span>
           </div>
           <ul class="job-points">
+            <li>구글 애즈 인하우스 직접 운영, 유튜브 캠페인 누적 조회수 26만 회</li>
             <li>생성형 AI 소재 사내 제작 체계 구축: 리드타임 약 1/3, 주 20~30개 소재 A/B 테스트</li>
             <li>3PL·WMS 도입: 건당 물류비 28% 절감, 일일 출고 처리량 5배</li>
           </ul>
         </article>
 
-        <!-- 2) 모스트엑스 -->
-        <article class="job-card">
-          <div class="job-header">
-            <div class="job-title-group">
-              <span class="job-company">모스트엑스</span>
-              <span class="job-role">온라인사업팀 · 부장/팀장 (팀원 5명)</span>
-            </div>
+        <article class="job">
+          <div class="job-head">
+            <span class="job-company">모스트엑스</span>
+            <span class="job-role">온라인사업팀 · 부장/팀장 (팀원 5명)</span>
             <span class="job-period">2022.04 ~ 2025.02</span>
           </div>
           <ul class="job-points">
             <li>루킨스 연매출 25억 → 54억, 광고비 대비 매출 5.4배</li>
             <li>메가 인플루언서 공구 13억 · 23억(GMV)</li>
+            <li>헤어랩 런칭: 공구 1시간 500대 완판 → GS홈쇼핑 진입</li>
+            <li>스마트스토어 10개월 만에 프리미엄 등급(월 2.0~2.5억), 쿠팡 로켓배송 월 약 1.2억</li>
           </ul>
         </article>
 
-        <!-- 3) 두리화장품 -->
-        <article class="job-card">
-          <div class="job-header">
-            <div class="job-title-group">
-              <span class="job-company">두리화장품</span>
-              <span class="job-role">온라인영업팀 · 차장/팀장</span>
-            </div>
+        <article class="job">
+          <div class="job-head">
+            <span class="job-company">두리화장품</span>
+            <span class="job-role">온라인영업팀 · 차장/팀장</span>
             <span class="job-period">2013.11 ~ 2019.06, 2020.03 ~ 2020.10</span>
           </div>
           <ul class="job-points">
-            <li>자사몰 회원 11만 명, ROAS 600% → 1,000%</li>
             <li>2017 온라인팀 연매출 약 50억</li>
+            <li>자사몰 회원 11만 명, ROAS 600% → 1,000%</li>
+            <li>CJ오쇼핑 직매입, 면세점 6개 점포, 아마존닷컴 공식 스토어 오픈</li>
           </ul>
         </article>
-      </div>
 
-      <!-- 5. earlier 한 줄 -->
-      <div class="earlier-box">
-        <span class="earlier-label">이전 경력:</span>2006 ~ 2020: 바즈코리아 · 류진코스메틱 · 후너스바이오 · 씨앤티네트웍스 · 장수농가 — 수입 화장품 벤더, 쇼핑몰 오픈·운영, 온라인 채널 영업
-      </div>
-
+        <p class="earlier">그 밖의 경력 (2006 ~ 2020): 바즈코리아 · 류진코스메틱 · 후너스바이오 · 씨앤티네트웍스 · 장수농가 — 수입 화장품 벤더, 쇼핑몰 오픈·운영, 온라인 채널 영업</p>
+      </section>
     </div>
 
-    <!-- 1쪽 푸터 -->
-    <footer class="page-footer">
-      <span>이 문서와 사이트는 Claude(지휘)와 Gemini(제작)로 만들었습니다.</span>
+    <footer class="foot">
+      <span>윤성조 · 브랜드·이커머스 총괄</span>
       <span>1 / 2</span>
     </footer>
   </div>
 
-  <!-- ==========================================================================
-       2쪽 — AI 프로젝트 5개 (A4 세로)
-       ========================================================================== -->
-  <div class="page page-2">
-    <div class="page-content">
-      
-      <!-- 프로젝트 섹션 헤더 -->
-      <div class="profile-header projects-header">
-        <div class="profile-title-wrap">
-          <h2 class="profile-name" style="font-size: 20px;">AI 프로젝트</h2>
-        </div>
-        <div class="profile-meta">
-          <div>사이트: <strong>seongjoyoun-portfolio.vercel.app</strong></div>
-        </div>
+  <!-- 2쪽: 작업·기획·연락 -->
+  <div class="page">
+    <header class="top">
+      <div class="top-name">윤성조</div>
+      <div class="top-meta">
+        <span><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></span>
+        <span><a href="https://seongjoyoun-portfolio.vercel.app/">seongjoyoun-portfolio.vercel.app</a></span>
       </div>
+    </header>
 
-      <!-- 프로젝트 5개 리스트 (break-inside: avoid) -->
-      <div class="projects-list">
+    <div class="page-body" style="padding-top: 7mm;">
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">작업</h2>
+        </div>
+        <div class="works">
+          <article class="work-feature">
+            <img class="work-img work-img-16x10" src="../assets/video/perfume/poster.webp" alt="스크롤하면 향수병이 돌아가는 웹사이트 화면">
+            <h3 class="work-name">스크롤하면 향수병이 돌아가는 웹사이트</h3>
+            <p class="work-desc">Miss Dior Blooming Bouquet를 소재로 한 콘셉트 사이트. 기획과 아트 디렉션을 맡아 3일 만에 공개했습니다.</p>
+            <a class="work-link" href="https://perfume-portfolio-lake.vercel.app">perfume-portfolio-lake.vercel.app</a>
+            <p class="work-note">비상업 개인 작업입니다. Dior와 무관하며 제품과 상표는 해당 브랜드의 것입니다.</p>
+          </article>
+          <div class="works-side">
+            <article>
+              <img class="work-img work-img-16x9" src="../assets/video/fable/poster.webp" alt="3D 단편 애니메이션 타이틀 화면">
+              <h3 class="work-name">The Fable of Clawd × SJ SKIN's</h3>
+              <p class="work-desc">선물을 부탁하는 한 줄이 다음 날 아침 엄마 집 창턱에 닿기까지. 세럼 하나를 60초 이야기로 만들었습니다.</p>
+              <p class="work-note">레퍼런스용 비상업 작업</p>
+            </article>
+            <article>
+              <img class="work-img work-img-16x9" src="../assets/video/shortform/dalba-poster.webp" alt="제품 광고 영상 장면">
+              <h3 class="work-name">20초 제품 광고 3편</h3>
+              <p class="work-desc">AI로 만든 화장품 광고 영상. 영상마다 제작 방식과 판단을 기록했습니다.</p>
+              <a class="work-link" href="https://seongjoyoun-portfolio.vercel.app/cases/shortform/">영상 보기</a>
+              <p class="work-note">브랜드와 무관한 비공식 포트폴리오용 작업</p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-        <!-- 1) 인플루언서 공구 후보 선별 -->
-        <article class="project-item">
-          <div class="project-top">
-            <div class="project-title-wrap">
-              <span class="project-num">01</span>
-              <h3 class="project-title">인플루언서 공구 후보 선별</h3>
-            </div>
-            <span class="badge">프로토타입</span>
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">이렇게 판단합니다</h2>
+          <p class="section-intro">문제를 정하고, 기준을 세우고, 작동하는 도구로 만들어 확인했습니다.</p>
+        </div>
+
+        <article class="case">
+          <h3 class="case-name">인플루언서 공구 후보 선별</h3>
+          <div>
+            <p class="case-summary">팔로워 수가 아니라 '구매 문의 댓글 비율'로 공구 후보를 고릅니다.</p>
+            <p class="case-facts"><span>자동 테스트 42개 통과</span><span>발굴부터 출고까지 5단계</span><span>프로토타입</span></p>
+            <a class="case-link" href="https://seongjoyoun-portfolio.vercel.app/cases/influencer/">케이스 보기</a>
           </div>
-          <p class="project-summary">공구 후보를 '구매 문의 댓글 비율'로 고르고, 제안부터 샘플 출고까지 한 흐름으로 묶었습니다.</p>
-          <div class="project-results">
-            <span class="result-chip">자동 테스트 42개</span>
-            <span class="result-chip">5단계 흐름</span>
-          </div>
-          <div class="project-link-line">체험: seongjoyoun-portfolio.vercel.app/cases/influencer/</div>
         </article>
 
-        <!-- 2) SJ 프루프 -->
-        <article class="project-item">
-          <div class="project-top">
-            <div class="project-title-wrap">
-              <span class="project-num">02</span>
-              <h3 class="project-title">SJ 프루프</h3>
-            </div>
-            <span class="badge">프로토타입</span>
+        <article class="case">
+          <h3 class="case-name">상세페이지 제작기<br>SJ 프루프</h3>
+          <div>
+            <p class="case-summary">받지 않은 사실은 쓰지 않고, 수치마다 시험 조건을 붙입니다.</p>
+            <p class="case-facts"><span>출처 주소가 붙은 사실 78/78</span><span>합성 자료 0</span><span>근거가 약해 뺀 주장 8건</span><span>메디큐브와 무관한 비공식 샘플</span></p>
+            <a class="case-link" href="https://seongjoyoun-portfolio.vercel.app/cases/sj-proof/">케이스 보기</a>
           </div>
-          <p class="project-summary">상세페이지 제작기입니다. 받지 않은 사실은 쓰지 않고, 수치마다 시험 조건을 붙입니다.</p>
-          <div class="project-results">
-            <span class="result-chip">출처 주소 78/78</span>
-            <span class="result-chip">합성 자료 0</span>
-            <span class="result-chip">뺀 주장 8건</span>
-          </div>
-          <div class="project-note">메디큐브와 무관한 비공식 샘플, 공식몰 공개 정보 기반</div>
-          <div class="project-link-line">체험: seongjoyoun-portfolio.vercel.app/cases/sj-proof/</div>
         </article>
 
-        <!-- 3) SJ RANK -->
-        <article class="project-item">
-          <div class="project-top">
-            <div class="project-title-wrap">
-              <span class="project-num">03</span>
-              <h3 class="project-title">SJ RANK</h3>
-            </div>
-            <span class="badge">프로토타입</span>
+        <article class="case">
+          <h3 class="case-name">검색 유입 진단<br>SJ RANK</h3>
+          <div>
+            <p class="case-summary">점검 결과를 나열하지 않고, 무엇부터 할지 90일 실행 플랜으로 정리합니다.</p>
+            <p class="case-facts"><span>진단 화면 5개</span><span>진단 1회 약 $0.04</span><span>가상 쇼핑몰 데이터로 검증한 프로토타입</span></p>
+            <a class="case-link" href="https://seongjoyoun-portfolio.vercel.app/cases/sj-rank/">케이스 보기</a>
           </div>
-          <p class="project-summary">검색 유입 진단 도구입니다. 점검 결과를 나열하는 대신 무엇부터 할지 90일 실행 플랜으로 정리합니다.</p>
-          <div class="project-results">
-            <span class="result-chip">화면 5개</span>
-            <span class="result-chip">진단 1회 약 $0.04</span>
-          </div>
-          <div class="project-link-line">체험: seongjoyoun-portfolio.vercel.app/cases/sj-rank/</div>
         </article>
 
-        <!-- 4) AI 제품 광고 영상 -->
-        <article class="project-item">
-          <div class="project-top">
-            <div class="project-title-wrap">
-              <span class="project-num">04</span>
-              <h3 class="project-title">AI 제품 광고 영상</h3>
-            </div>
-            <span class="badge">프로토타입</span>
+        <article class="case">
+          <h3 class="case-name">이 사이트를 만든 방식</h3>
+          <div>
+            <p class="case-summary">제가 정하고 AI가 만들고, 검수로 걸러 낸 과정을 기록했습니다.</p>
+            <p class="case-facts"><span>제작 지시서 14건 중 11건 한 번에 통과</span><span>2026-12-07 기준</span></p>
+            <a class="case-link" href="https://seongjoyoun-portfolio.vercel.app/cases/orchestration/">케이스 보기</a>
           </div>
-          <p class="project-summary">AI로 만든 20초 제품 광고 3편입니다. 영상마다 어떻게 만들었고 무엇을 판단했는지 기록했습니다.</p>
-          <div class="project-results">
-            <span class="result-chip">20초 9:16</span>
-            <span class="result-chip">AI 현금 비용 $0</span>
-          </div>
-          <div class="project-note">메디큐브와 무관한 비공식 샘플, 공식몰 공개 정보 기반</div>
-          <div class="project-link-line">체험: seongjoyoun-portfolio.vercel.app/cases/shortform/</div>
         </article>
+      </section>
 
-        <!-- 5) 이 사이트를 만든 방식 -->
-        <article class="project-item">
-          <div class="project-top">
-            <div class="project-title-wrap">
-              <span class="project-num">05</span>
-              <h3 class="project-title">이 사이트를 만든 방식</h3>
-            </div>
-            <span class="badge">프로토타입</span>
-          </div>
-          <p class="project-summary">제가 정하고, AI가 만들고, 검수에서 걸러 냈습니다. 실패한 기록까지 남겼습니다.</p>
-          <div class="project-results">
-            <span class="result-chip">M1 작업 3개</span>
-            <span class="result-chip">왕복 5회</span>
-          </div>
-          <div class="project-link-line">체험: seongjoyoun-portfolio.vercel.app/cases/orchestration/</div>
-        </article>
-
-      </div>
-
+      <section class="contact">
+        <p class="contact-title">함께 일할 브랜드를 찾고 있습니다.</p>
+        <a class="contact-email" href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a>
+      </section>
     </div>
 
-    <!-- 2쪽 푸터 -->
-    <footer class="page-footer">
-      <span>이 문서와 사이트는 Claude(지휘)와 Gemini(제작)로 만들었습니다.</span>
+    <footer class="foot">
+      <span>seongjoyoun-portfolio.vercel.app</span>
       <span>2 / 2</span>
     </footer>
   </div>
