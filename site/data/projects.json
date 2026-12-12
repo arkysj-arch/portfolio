@@ -1,7 +1,7 @@
 [
   {
     "id": "influencer",
-    "title": "인플루언서 제안 자동화",
+    "title": "인플루언서 공구 후보 선별",
     "summary": "팔로워 수 대신 '구매 문의 댓글 비율'로 후보 선별부터 제안·출고까지 자동화",
     "badge": "프로토타입",
     "link": "cases/influencer/",
@@ -25,7 +25,7 @@
   },
   {
     "id": "shortform",
-    "title": "숏폼 영상 생성기",
+    "title": "AI 제품 광고 영상",
     "summary": "원작을 베끼지 않고 컷·자막·사운드 구조만 학습해 A/B 테스트 소재를 제작하는 생성기",
     "badge": "프로토타입",
     "link": "cases/shortform/",
@@ -33,7 +33,7 @@
   },
   {
     "id": "orchestration",
-    "title": "오케스트레이션",
+    "title": "이 사이트를 만든 방식",
     "summary": "Claude 지휘와 Gemini 제작으로 이 포트폴리오 웹사이트를 구축한 AI 협업 방식",
     "badge": "프로토타입",
     "link": "cases/orchestration/",

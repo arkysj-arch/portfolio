@@ -1,5 +1,5 @@
 /**
- * 인플루언서 제안 자동화 체험형 데모 (T02)
+ * 인플루언서 공구 후보 선별 체험형 데모 (T02)
  * Pure JavaScript (No external libraries)
  */
 
