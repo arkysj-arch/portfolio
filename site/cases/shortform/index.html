@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI 제품 광고 영상 | 케이스 스터디</title>
-  <meta name="description" content="AI 제품 광고 4편과 제작 과정. 달바 토너의 가로형 제품 광고와 세로형 AI 인플루언서 루틴을 비교해 보세요.">
+  <meta name="description" content="원작을 베끼지 않고 컷·자막·사운드 구조만 학습해 A/B 테스트 소재를 제작하는 생성기">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#FBFBFA">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="윤성조 포트폴리오">
   <meta property="og:title" content="AI 제품 광고 영상 | 케이스 스터디">
-  <meta property="og:description" content="AI 제품 광고 4편과 제작 과정. 달바 토너의 가로형 제품 광고와 세로형 AI 인플루언서 루틴을 비교해 보세요.">
+  <meta property="og:description" content="원작을 베끼지 않고 컷·자막·사운드 구조만 학습해 A/B 테스트 소재를 제작하는 생성기">
   <meta property="og:url" content="https://seongjoyoun-portfolio.vercel.app/cases/shortform/">
   <meta property="og:image" content="https://seongjoyoun-portfolio.vercel.app/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -56,19 +56,15 @@
         </div>
         <h1 class="case-title">AI 제품 광고 영상</h1>
         <p class="case-lead">
-          AI로 만든 제품 광고 4편입니다. 달바 토너는 같은 제품을 두 가지 시선으로 담았습니다. 가로 화면에서는 병과 제형을, 세로 화면에서는 잠들기 전 손동작을 따라갑니다.
+          AI로 만든 20초 제품 광고 3편입니다. 영상마다 어떻게 만들었고 무엇을 판단했는지 기록했습니다.
         </p>
-        <nav class="dalba-links" aria-label="달바 영상 비교">
-          <a href="#dalba-film">가로 광고 · 20초</a>
-          <a href="#dalba-night">AI 인플루언서 루틴 · 22초</a>
-        </nav>
       </header>
 
       <!-- 맨 위 안내 상자 -->
       <div class="case-notice-box">
         <div class="notice-badge">안내</div>
         <p class="notice-text">
-          메디큐브·달바와 무관한 비공식 포트폴리오 샘플입니다. 공식몰에 공개된 제품 사진을 사용했습니다. 네 번째 영상은 AI 가상 인물로 연출했으며 실제 사용 후기가 아닙니다. SNS 게시나 광고 집행은 하지 않았습니다.
+          메디큐브·달바와 무관한 비공식 포트폴리오 샘플입니다. 공식몰에 공개된 제품 사진을 썼고, 업로드·광고 집행은 하지 않았습니다.
         </p>
       </div>
 
@@ -307,7 +303,7 @@
             <span class="stage-number">05</span>
             <span class="stage-badge">직접 체험</span>
           </div>
-          <h2 class="stage-title">완성 영상 4편</h2>
+          <h2 class="stage-title">완성 영상 3편</h2>
           <div class="stage-content">
             <div class="video-player-wrap">
               <video class="shortform-video" controls playsinline preload="none" poster="../../assets/video/shortform/poster.webp">
@@ -318,14 +314,13 @@
               <p class="video-tools"><strong>사용 도구</strong> Claude · Google Flow(이미지·영상) · FFmpeg</p>
             </div>
             <div class="video-player-wrap video-player-wrap--wide">
-              <video id="dalba-film" class="shortform-video shortform-video--wide" controls playsinline preload="none" poster="../../assets/video/shortform/dalba-poster.webp">
+              <video class="shortform-video shortform-video--wide" controls playsinline preload="none" poster="../../assets/video/shortform/dalba-poster.webp">
                 <source src="../../assets/video/shortform/dalba_vita_toning_serum_toner.mp4" type="video/mp4">
                 브라우저가 비디오 태그를 지원하지 않습니다.
               </video>
               <p class="video-caption">두 번째 영상: 달바 비타 토닝 세럼 토너 20초 광고(16:9). Google Flow 워터마크는 지우지 않았습니다.</p>
               <p class="video-tools"><strong>제작 방식</strong> Claude로 자동 생성·편집 (조사·장면표·문안·브라우저 조작·검수·편집)</p>
               <p class="video-tools"><strong>사용 도구</strong> Claude · Nano Banana 2.1·Pro · Google Flow(Omni 1.2 Flash) · Flow Music · FFmpeg</p>
-              <a class="dalba-compare" href="#dalba-night">같은 토너의 세로 루틴 보기 ↓</a>
             </div>
             <div class="video-player-wrap video-player-wrap--wide">
               <video class="shortform-video shortform-video--wide" controls playsinline preload="none" poster="../../assets/video/shortform/evening-glow-poster.webp">
@@ -335,18 +330,6 @@
               <p class="video-caption">세 번째 영상: EVENING GLOW 20초 제품 광고(16:9).</p>
               <p class="video-tools"><strong>제작 방식</strong> 안티그래비티(Antigravity)로 자동 생성·편집</p>
               <p class="video-tools"><strong>사용 도구</strong> Antigravity</p>
-            </div>
-            <div class="video-player-wrap dalba-routine" id="dalba-night">
-              <h3 class="subsection-title">04 · 잠들기 전, 토너 한 병</h3>
-              <video class="shortform-video" aria-label="달바 비타 토닝 세럼 토너 나이트 루틴, AI 가상 인물 연출" controls playsinline preload="none" poster="../../assets/video/shortform/dalba-night.webp">
-                <source src="../../assets/video/shortform/dalba-night.mp4" type="video/mp4">
-                <a href="../../assets/video/shortform/dalba-night.mp4">22초 영상 열기</a>
-              </video>
-              <p class="video-caption">달바 비타 토닝 세럼 토너 · 22초 · 9:16<br>AI 가상 인물이 등장하는 비공식 포트폴리오 샘플입니다.</p>
-              <p class="video-tools"><strong>연출</strong> 머리를 귀 뒤로 넘기고 시선을 내리는 순간에 제품을 보여줬습니다. 손바닥에서 볼로 이어지는 동작은 가까이 잡았습니다.</p>
-              <p class="video-tools"><strong>제작 판단</strong> 병 모양과 라벨을 그대로 보여주기 위해 <a href="https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000581">공식몰 제품 사진</a>을 따로 편집했습니다. 손과 볼에 보이는 제형은 AI로 연출했습니다.</p>
-              <p class="video-tools"><strong>사용 도구</strong> Codex · YouViCo(Seedance 2.5 Flash) · FFmpeg</p>
-              <a class="dalba-compare" href="#dalba-film">같은 토너의 가로 광고 보기 ↑</a>
             </div>
             <div class="demo-action-box" style="margin-top: 2rem; align-items: center;">
               <div class="btn-group">

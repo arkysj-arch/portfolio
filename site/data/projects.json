@@ -26,7 +26,7 @@
   {
     "id": "shortform",
     "title": "AI 제품 광고 영상",
-    "summary": "AI 제품 광고 4편과 제작 과정. 달바 토너의 가로형 제품 광고와 세로형 AI 인플루언서 루틴을 비교해 보세요.",
+    "summary": "원작을 베끼지 않고 컷·자막·사운드 구조만 학습해 A/B 테스트 소재를 제작하는 생성기",
     "badge": "프로토타입",
     "link": "cases/shortform/",
     "ready": true
