@@ -285,6 +285,31 @@
   margin-right: 6px;
 }
 
+.dalba-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 18px;
+}
+
+.dalba-links a, .dalba-compare, .dalba-routine a {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.dalba-links a, .dalba-compare {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.dalba-compare { margin-top: 14px; }
+#dalba-film, #dalba-night { scroll-margin-top: 24px; }
+.dalba-routine { margin-top: 56px; max-width: 520px; word-break: keep-all; }
+.dalba-routine .subsection-title { margin: 0 0 18px; }
+.dalba-routine .video-tools { margin-top: 14px; }
+.dalba-routine .shortform-video { max-width: min(360px, 39vh); }
+
 /* 5단: 버튼 그룹 */
 .btn-group {
   display: flex;
