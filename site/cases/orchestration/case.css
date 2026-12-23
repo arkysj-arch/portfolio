@@ -10,10 +10,10 @@
   border: 1px solid var(--color-text);
 }
 
-/* 2. 판단 섹션: 역할 카드 3개 & 원칙 배너 */
+/* 2. 판단 섹션: 역할 카드 4개 & 원칙 배너 */
 .roles-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px 32px;
   margin: 28px 0 24px;
 }
@@ -301,7 +301,7 @@
 /* 반응형 대응 (900px, 768px, 640px, 375px) */
 @media (max-width: 900px) {
   .roles-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
   }
 
@@ -322,6 +322,11 @@
 }
 
 @media (max-width: 640px) {
+  .roles-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
   .process-flow {
     grid-template-columns: 1fr;
     gap: 18px;

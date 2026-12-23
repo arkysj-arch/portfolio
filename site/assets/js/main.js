@@ -35,7 +35,7 @@ const defaultProjects = [
   {
     id: "orchestration",
     title: "이 사이트를 만든 방식",
-    summary: "Claude 지휘와 Gemini 제작으로 이 포트폴리오 웹사이트를 구축한 AI 협업 방식",
+    summary: "기획·제작·검수를 나눠 이 포트폴리오 웹사이트를 만든 AI 협업 방식",
     badge: "프로토타입",
     link: "cases/orchestration/",
     ready: true
