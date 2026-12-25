@@ -3,46 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>인플루언서 공구 후보 선별 | 케이스 스터디</title>
-  <meta name="description" content="팔로워 수 대신 '구매 문의 댓글 비율'로 후보 선별부터 제안·출고까지 자동화한 CRM 파이프라인">
+  <title>인플루언서 공구 후보 선별 | 윤성조</title>
+  <meta name="description" content="공구 후보를 '구매 문의 댓글 비율'로 고르고, 제안부터 샘플 출고까지 한 흐름으로 묶었습니다.">
+  <link rel="canonical" href="https://seongjoyoun-portfolio.vercel.app/cases/influencer/">
   <meta name="theme-color" content="#FBFBFA">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
 
   <!-- og:start -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="윤성조 포트폴리오">
-  <meta property="og:title" content="인플루언서 공구 후보 선별 | 케이스 스터디">
-  <meta property="og:description" content="팔로워 수 대신 &#x27;구매 문의 댓글 비율&#x27;로 후보 선별부터 제안·출고까지 자동화한 CRM 파이프라인">
+  <meta property="og:title" content="인플루언서 공구 후보 선별 | 윤성조">
+  <meta property="og:description" content="공구 후보를 '구매 문의 댓글 비율'로 고르고, 제안부터 샘플 출고까지 한 흐름으로 묶었습니다.">
   <meta property="og:url" content="https://seongjoyoun-portfolio.vercel.app/cases/influencer/">
-  <meta property="og:image" content="https://seongjoyoun-portfolio.vercel.app/assets/og.png">
+  <meta property="og:image" content="https://seongjoyoun-portfolio.vercel.app/assets/og/influencer.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <!-- og:end -->
 </head>
 <body>
+  <a href="#main" class="skip-link">본문으로 바로가기</a>
 
   <!-- 공통 헤더 -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="../../" class="site-logo">윤성조</a>
-      <nav class="site-nav">
-        <a href="../../#projects">프로젝트 목록</a>
-        <a href="../../demos/influencer/">체험 데모</a>
+      <nav class="site-nav" aria-label="주 메뉴">
+        <a href="../../#work">작업</a>
+        <a href="../../#cases">기획</a>
+        <a href="../../#career">경력</a>
+        <a href="../../#contact">연락</a>
       </nav>
     </div>
   </header>
 
-  <main class="case-page">
+  <main id="main" class="case-page">
     <div class="container">
 
       <!-- 브레드크럼 -->
       <nav class="breadcrumb" aria-label="경로">
         <a href="../../">홈</a>
         <span class="breadcrumb-separator">/</span>
-        <a href="../../#projects">케이스</a>
+        <a href="../../#cases">케이스</a>
         <span class="breadcrumb-separator">/</span>
         <span>인플루언서 공구 후보 선별</span>
       </nav>
@@ -56,7 +61,17 @@
         <p class="case-lead">
           공구 후보를 '구매 문의 댓글 비율'로 고르고, 제안부터 샘플 출고까지 한 흐름으로 묶었습니다.
         </p>
+        <div class="case-actions">
+          <a href="../../demos/influencer/" class="btn btn-primary">데모 눌러 보기</a>
+        </div>
       </header>
+
+      <figure class="case-visual">
+        <div class="case-visual-frame">
+          <img src="../../assets/img/cases/influencer.webp" alt="데모의 점수 단계: 가상 후보 3명을 구매 문의 댓글, 피부 고민 일치도, 연락처·공구 이력으로 채점해 적격과 탈락을 나눈 화면" width="1440" height="900">
+        </div>
+        <figcaption>체험형 데모의 점수 단계입니다. 후보 3명은 모두 가상 인물입니다.</figcaption>
+      </figure>
 
       <!-- 5단 고정 구조 (SPEC 3-1 & GEMINI.md) -->
       <div class="case-stages">
@@ -86,7 +101,7 @@
             <p>
               기준은 <strong class="stage-highlight">구매 문의 댓글 비율</strong>입니다. 최근 릴스 3개에 달린 실제 댓글 가운데 구매를 묻는 댓글이 얼마나 되는지 봅니다.
             </p>
-            <p style="color: var(--color-muted); font-size: 0.95rem;">
+            <p class="stage-sub">
               이미 제안한 사람은 다시 분석하지 않고, 90일 안에는 다시 제안하지 않습니다. 거절하거나 수신을 거부하면 거기서 닫고 다시 연락하지 않습니다.
             </p>
           </div>
@@ -148,10 +163,6 @@
                 <div class="result-stat-num">5<span style="font-size: 1.1rem; font-weight: 600;">단계</span></div>
                 <div class="result-stat-label">발굴 &rarr; 제안 &rarr; 발송 &rarr; 회신 분류 &rarr; 보고</div>
               </div>
-              <div class="result-stat-box">
-                <div class="result-stat-num" style="font-size: 1.35rem; padding-top: 0.35rem;">프로토타입</div>
-                <div class="result-stat-label">실제 운영 수치 없음</div>
-              </div>
             </div>
           </div>
         </section>
@@ -169,21 +180,28 @@
             </p>
             <div class="demo-action-box">
               <a href="../../demos/influencer/" class="btn btn-primary">
-                데모 열기 &rarr;
+                데모 눌러 보기
               </a>
             </div>
           </div>
         </section>
 
       </div>
+
+      <nav class="case-next" aria-label="다음 케이스">
+        <a href="../sj-proof/">
+          <span class="case-next-label">다음 케이스</span>
+          <span class="case-next-title">상세페이지 제작기 SJ 프루프</span>
+        </a>
+      </nav>
     </div>
   </main>
 
   <!-- 푸터 -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-copy">&copy; 2026 윤성조.</div>
-      <div class="footer-contact">연락처: <strong><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></strong></div>
+      <div class="footer-copy">&copy; 2026 윤성조</div>
+      <div class="footer-contact"><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></div>
     </div>
   </footer>
 

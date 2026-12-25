@@ -7,9 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>윤성조 | 브랜드·이커머스 총괄</title>
   <meta name="description" content="뷰티디바이스·화장품 이커머스 17년. 브랜드 런칭부터 공구·홈쇼핑·자사몰까지 매출을 직접 만들어 왔습니다.">
+  <link rel="canonical" href="https://seongjoyoun-portfolio.vercel.app/">
   <meta name="theme-color" content="#FBFBFA">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="assets/css/home.css">
 
   <!-- og:start -->
@@ -23,8 +25,25 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <!-- og:end -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://seongjoyoun-portfolio.vercel.app/",
+    "inLanguage": "ko",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "윤성조",
+      "jobTitle": "브랜드·이커머스 총괄",
+      "description": "뷰티디바이스·화장품 이커머스 17년. 브랜드 런칭부터 공구·홈쇼핑·자사몰까지 매출을 직접 만들어 왔습니다.",
+      "email": "mailto:ganziskin@gmail.com",
+      "url": "https://seongjoyoun-portfolio.vercel.app/"
+    }
+  }
+  </script>
 </head>
 <body>
+  <a href="#main" class="skip-link">본문으로 바로가기</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" id="top" class="site-name">윤성조</a>
@@ -37,18 +56,39 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="container hero-inner">
         <p class="hero-role">브랜드·이커머스 총괄</p>
-        <h1 class="hero-title">팔리는 이야기를 기획하고, AI로 빠르게 만듭니다.</h1>
+        <h1 class="hero-title"><span class="hero-line">팔리는 이야기를 기획하고,</span> <span class="hero-line">AI로 빠르게 만듭니다.</span></h1>
         <div class="hero-bottom">
           <p class="hero-intro">뷰티디바이스·화장품 이커머스 17년. 브랜드 런칭부터 공구·홈쇼핑·자사몰까지 매출을 직접 만들어 왔습니다.</p>
           <div class="hero-actions">
             <a href="#work" class="text-link">작업 보기</a>
-            <a href="mailto:ganziskin@gmail.com" class="text-link">이메일 보내기</a>
+            <a href="#career" class="text-link">경력 보기</a>
+            <a href="assets/pdf/yoon-seongjo-portfolio.pdf" class="text-link" download>포트폴리오 PDF</a>
           </div>
         </div>
+
+        <!-- 숫자 근거: data/career.json -->
+        <dl class="proof">
+          <div class="metric-item">
+            <dt class="metric-label">루킨스 연매출 (2023 → 2024)</dt>
+            <dd class="metric-value">25억 → 54억</dd>
+          </div>
+          <div class="metric-item">
+            <dt class="metric-label">메가 인플루언서 공구 2건 (GMV)</dt>
+            <dd class="metric-value">약 36억</dd>
+          </div>
+          <div class="metric-item">
+            <dt class="metric-label">헤어랩 출시 4개월 누적 매출 (홈쇼핑 20억 포함)</dt>
+            <dd class="metric-value">약 30억</dd>
+          </div>
+          <div class="metric-item">
+            <dt class="metric-label">사내에서 AI로 만들어 A/B 테스트한 광고 소재</dt>
+            <dd class="metric-value">주 10여 개</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -82,6 +122,26 @@
           </div>
         </article>
 
+        <article class="work-featured">
+          <a href="cases/shortform/#inside-winter" class="media-frame media-frame-16x9" tabindex="-1" aria-hidden="true">
+            <img
+              src="assets/video/shortform/inside-winter-trio.webp"
+              alt=""
+              loading="lazy"
+            >
+          </a>
+          <div class="featured-caption">
+            <div class="featured-main">
+              <h3 class="work-name">겨울의 안쪽</h3>
+              <p class="work-desc">입은 옷의 원단이 그대로 풍경이 되는 45초 패션 필름. 겨울 소재 다섯 가지로 다섯 개의 세계를 만들었습니다.</p>
+            </div>
+            <div class="featured-aside">
+              <a href="cases/shortform/#inside-winter" class="text-link">영상 보기</a>
+              <p class="work-note">가상의 옷과 AI 모델로 만든 포트폴리오용 작업입니다.</p>
+            </div>
+          </div>
+        </article>
+
         <div class="work-pair">
           <article class="work-item">
             <div class="media-frame media-frame-16x9">
@@ -104,15 +164,15 @@
           </article>
 
           <article class="work-item">
-            <div class="media-frame media-frame-16x9">
+            <a href="cases/shortform/" class="media-frame media-frame-16x9" tabindex="-1" aria-hidden="true">
               <img
                 src="assets/video/shortform/dalba-poster.webp"
-                alt="20초 제품 광고 3편"
+                alt=""
                 loading="lazy"
               >
-            </div>
-            <h3 class="work-name">20초 제품 광고 3편</h3>
-            <p class="work-desc">AI로 만든 화장품 광고 영상. 영상마다 제작 방식과 판단을 기록했습니다.</p>
+            </a>
+            <h3 class="work-name">AI 제품 광고 4편</h3>
+            <p class="work-desc">달바 토너 한 병을 가로형 제품 광고와 세로형 나이트 루틴으로 풀었습니다.</p>
             <p class="work-link-row">
               <a href="cases/shortform/" class="text-link">영상 보기</a>
             </p>
@@ -130,26 +190,53 @@
           <p class="section-intro">문제를 정하고, 기준을 세우고, 작동하는 도구로 만들어 확인했습니다.</p>
         </div>
 
-        <ul class="cases-list">
-          <li class="case-row">
+        <ul class="cases-grid">
+          <li class="case-card">
+            <a href="cases/influencer/" class="case-thumb" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/cases/influencer.webp" alt="" width="1440" height="900" loading="lazy">
+            </a>
             <h3 class="case-name">인플루언서 공구 후보 선별</h3>
             <p class="case-summary">팔로워 수가 아니라 '구매 문의 댓글 비율'로 공구 후보를 고릅니다.</p>
-            <a href="cases/influencer/" class="text-link case-link">케이스 보기</a>
+            <p class="case-facts">프로토타입 · 자동 테스트 42개 통과</p>
+            <p class="case-links">
+              <a href="cases/influencer/" class="text-link">케이스 보기</a>
+              <a href="demos/influencer/" class="text-link">데모 눌러 보기</a>
+            </p>
           </li>
-          <li class="case-row">
+          <li class="case-card">
+            <a href="cases/sj-proof/" class="case-thumb" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/cases/sj-proof.webp" alt="" width="1440" height="900" loading="lazy">
+            </a>
             <h3 class="case-name">상세페이지 제작기 SJ 프루프</h3>
             <p class="case-summary">받지 않은 사실은 쓰지 않고, 수치마다 시험 조건을 붙입니다.</p>
-            <a href="cases/sj-proof/" class="text-link case-link">케이스 보기</a>
+            <p class="case-facts">프로토타입 · 사실 78개 모두 출처 표시 · 메디큐브와 무관한 비공식 샘플</p>
+            <p class="case-links">
+              <a href="cases/sj-proof/" class="text-link">케이스 보기</a>
+              <a href="demos/sj-proof/" class="text-link">데모 눌러 보기</a>
+            </p>
           </li>
-          <li class="case-row">
+          <li class="case-card">
+            <a href="cases/sj-rank/" class="case-thumb" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/sj-rank/plan.webp" alt="" width="1440" height="900" loading="lazy">
+            </a>
             <h3 class="case-name">검색 유입 진단 SJ RANK</h3>
             <p class="case-summary">점검 결과를 나열하지 않고, 무엇부터 할지 90일 실행 플랜으로 정리합니다.</p>
-            <a href="cases/sj-rank/" class="text-link case-link">케이스 보기</a>
+            <p class="case-facts">프로토타입 · 가상 쇼핑몰 데이터로 검증</p>
+            <p class="case-links">
+              <a href="cases/sj-rank/" class="text-link">케이스 보기</a>
+              <a href="demos/sj-rank/" class="text-link">화면 둘러보기</a>
+            </p>
           </li>
-          <li class="case-row">
+          <li class="case-card">
+            <a href="cases/orchestration/" class="case-thumb" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/cases/orchestration.webp" alt="" width="1440" height="900" loading="lazy">
+            </a>
             <h3 class="case-name">이 사이트를 만든 방식</h3>
             <p class="case-summary">제가 정하고 AI가 만들고, 검수로 걸러 낸 과정을 기록했습니다.</p>
-            <a href="cases/orchestration/" class="text-link case-link">케이스 보기</a>
+            <p class="case-facts">기록 · 문제를 찾아 고친 사례 4건</p>
+            <p class="case-links">
+              <a href="cases/orchestration/" class="text-link">케이스 보기</a>
+            </p>
           </li>
         </ul>
       </div>
@@ -159,48 +246,48 @@
       <div class="container section-inner">
         <h2 id="career-title" class="section-heading">만들어 온 매출</h2>
 
-        <dl class="metrics-grid">
-          <div class="metric-item">
-            <dt class="metric-label">루킨스 연매출 (2023 → 2024)</dt>
-            <dd class="metric-value">25억 → 54억</dd>
-          </div>
-          <div class="metric-item">
-            <dt class="metric-label">메가 인플루언서 공구 2건 (GMV)</dt>
-            <dd class="metric-value">약 36억</dd>
-          </div>
-          <div class="metric-item">
-            <dt class="metric-label">자사몰 ROAS</dt>
-            <dd class="metric-value">600% → 1,000%</dd>
-          </div>
-          <div class="metric-item">
-            <dt class="metric-label">생성형 AI 소재 사내 제작 체계로 매주 A/B 테스트한 광고 소재</dt>
-            <dd class="metric-value">주 20~30개</dd>
-          </div>
-        </dl>
-
-        <div class="career-table" role="region" aria-label="주요 경력">
+        <!-- 성과 문구 근거: data/career.json -->
+        <div class="career-table">
           <div class="career-row">
-            <div class="career-company">엘루오</div>
-            <div class="career-role">상품기획마케팅 · 차장</div>
-            <div class="career-period">2025.06 ~ 2026.10</div>
+            <div class="career-head">
+              <h3 class="career-company">엘루오</h3>
+              <p class="career-role">상품기획마케팅 · 차장</p>
+              <p class="career-period">2025.06 ~ 2026.10</p>
+            </div>
+            <ul class="career-points">
+              <li>구글 애즈 인하우스 직접 운영, 유튜브 캠페인 누적 조회수 26만 회</li>
+              <li>생성형 AI 소재 사내 제작 체계 구축: 리드타임 약 1/3, 주 10여 개 소재 A/B 테스트</li>
+              <li>3PL·WMS 도입: 건당 물류비 28% 절감, 일일 출고 처리량 5배</li>
+            </ul>
           </div>
           <div class="career-row">
-            <div class="career-company">모스트엑스</div>
-            <div class="career-role">온라인사업팀 · 부장/팀장</div>
-            <div class="career-period">2022.04 ~ 2025.02</div>
+            <div class="career-head">
+              <h3 class="career-company">모스트엑스</h3>
+              <p class="career-role">온라인사업팀 · 부장/팀장 (팀원 5명)</p>
+              <p class="career-period">2022.04 ~ 2025.02</p>
+            </div>
+            <ul class="career-points">
+              <li>루킨스 연매출 25억 → 54억, 광고비 대비 매출 5.4배</li>
+              <li>메가 인플루언서 공구 13억 · 23억(GMV)</li>
+              <li>헤어랩 런칭: 공구 1시간 500대 완판 → GS홈쇼핑 진입</li>
+              <li>스마트스토어 10개월 만에 프리미엄 등급(월 2.0~2.5억), 쿠팡 로켓배송 월 약 1.2억</li>
+            </ul>
           </div>
           <div class="career-row">
-            <div class="career-company">두리화장품</div>
-            <div class="career-role">온라인영업팀 · 차장/팀장</div>
-            <div class="career-period">2013.11 ~ 2019.06, 2020.03 ~ 2020.10</div>
+            <div class="career-head">
+              <h3 class="career-company">두리화장품</h3>
+              <p class="career-role">온라인영업팀 · 차장/팀장</p>
+              <p class="career-period">2013.11 ~ 2019.06<br>2020.03 ~ 2020.10</p>
+            </div>
+            <ul class="career-points">
+              <li>2017 온라인팀 연매출 약 50억</li>
+              <li>자사몰 회원 11만 명</li>
+              <li>CJ오쇼핑 직매입, 면세점 6개 점포, 아마존닷컴 공식 스토어 오픈</li>
+            </ul>
           </div>
         </div>
 
         <p class="career-earlier">그 밖의 경력 (2006 ~ 2020): 수입 화장품 벤더, 쇼핑몰 오픈·운영, 온라인 채널 영업</p>
-
-        <p class="career-download">
-          <a href="assets/pdf/yoon-seongjo-portfolio.pdf" class="text-link" download>포트폴리오 PDF 내려받기</a>
-        </p>
       </div>
     </section>
 
@@ -209,6 +296,10 @@
         <h2 id="contact-title" class="contact-heading">함께 일할 브랜드를 찾고 있습니다.</h2>
         <p class="contact-email-wrap">
           <a href="mailto:ganziskin@gmail.com" class="contact-email">ganziskin@gmail.com</a>
+        </p>
+        <p class="contact-actions">
+          <button type="button" class="text-link" data-copy-email="ganziskin@gmail.com" hidden>주소 복사</button>
+          <a href="assets/pdf/yoon-seongjo-portfolio.pdf" class="text-link" download>포트폴리오 PDF 내려받기</a>
         </p>
       </div>
     </section>

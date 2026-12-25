@@ -231,58 +231,102 @@
   font-weight: 400;
 }
 
-/* 5단: 세로/가로 영상 플레이어 (검정 배경 유지) */
-.video-player-wrap {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin: 24px auto 0;
-  max-width: 360px;
-  width: 100%;
+/* 완성 영상 목록: 영상 옆에 제작 기록 */
+.films {
+  margin-bottom: 72px;
 }
 
-.video-player-wrap--wide {
-  max-width: 720px;
-  margin-top: 40px;
+.film {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  padding-block: 32px;
+  border-top: 1px solid var(--color-border);
+  scroll-margin-top: 16px;
 }
 
-.shortform-video {
+.film-media video {
   width: 100%;
-  max-width: 360px;
   height: auto;
   aspect-ratio: 9 / 16;
-  border-radius: 0;
-  border: 1px solid var(--color-border);
   background-color: #000000;
-  display: block;
 }
 
-.shortform-video--wide {
-  max-width: 720px;
+.film--wide .film-media video {
   aspect-ratio: 16 / 9;
 }
 
-.video-caption {
-  font-size: 14px;
-  color: var(--color-muted);
-  text-align: center;
-  margin-top: 12px;
-  margin-bottom: 0;
-  line-height: 1.55;
+.film-title {
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
 }
 
-.video-tools {
-  font-size: 14px;
+.film-spec {
+  margin-top: 6px;
+  font-size: 15px;
   color: var(--color-muted);
-  text-align: center;
-  margin: 6px 0 0;
-  line-height: 1.55;
 }
 
-.video-tools strong {
-  color: var(--color-text);
+.film-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.film-notes dt {
+  font-size: 14px;
   font-weight: 600;
-  margin-right: 6px;
+}
+
+.film-notes dd {
+  max-width: 38em;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+@media (min-width: 768px) {
+  .films {
+    margin-bottom: 96px;
+  }
+
+  .film {
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 48px;
+    padding-block: 48px;
+  }
+
+  .film--wide {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .film {
+    grid-template-columns: 360px minmax(0, 1fr);
+    gap: 72px;
+  }
+
+  .film--wide {
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+    gap: 48px;
+  }
+}
+
+/* 접어 둔 역할 표 */
+summary.subsection-title {
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.role-table-wrap + .role-table-wrap {
+  margin-top: 24px;
+}
+
+.limits-next {
+  margin-top: 56px;
 }
 
 /* 5단: 버튼 그룹 */
@@ -319,19 +363,6 @@
   .stage-card .result-stats {
     grid-template-columns: 1fr;
     gap: 18px;
-  }
-
-  .video-player-wrap {
-    max-width: 100%;
-  }
-
-  .shortform-video {
-    max-width: 100%;
-  }
-
-  .video-player-wrap--wide,
-  .shortform-video--wide {
-    max-width: 100%;
   }
 
   .btn-group {

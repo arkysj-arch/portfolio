@@ -3,48 +3,52 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>이 사이트를 만든 방식 | 케이스 스터디</title>
-  <meta name="description" content="기획·제작·검수를 나눠 이 포트폴리오 웹사이트를 만든 AI 협업 방식">
+  <title>이 사이트를 만든 방식 | 윤성조</title>
+  <meta name="description" content="제가 정하고, AI가 만들고, 검수에서 걸러 낸 과정을 실패한 기록까지 남겼습니다.">
+  <link rel="canonical" href="https://seongjoyoun-portfolio.vercel.app/cases/orchestration/">
   <meta name="theme-color" content="#FBFBFA">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
   <link rel="stylesheet" href="case.css">
 
   <!-- og:start -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="윤성조 포트폴리오">
-  <meta property="og:title" content="이 사이트를 만든 방식 | 케이스 스터디">
-  <meta property="og:description" content="기획·제작·검수를 나눠 이 포트폴리오 웹사이트를 만든 AI 협업 방식">
+  <meta property="og:title" content="이 사이트를 만든 방식 | 윤성조">
+  <meta property="og:description" content="제가 정하고, AI가 만들고, 검수에서 걸러 낸 과정을 실패한 기록까지 남겼습니다.">
   <meta property="og:url" content="https://seongjoyoun-portfolio.vercel.app/cases/orchestration/">
-  <meta property="og:image" content="https://seongjoyoun-portfolio.vercel.app/assets/og.png">
+  <meta property="og:image" content="https://seongjoyoun-portfolio.vercel.app/assets/og/orchestration.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <!-- og:end -->
 </head>
 <body>
+  <a href="#main" class="skip-link">본문으로 바로가기</a>
 
   <!-- 공통 헤더 -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="../../" class="site-logo">윤성조</a>
-      <nav class="site-nav">
-        <a href="../../#projects">프로젝트 목록</a>
+      <nav class="site-nav" aria-label="주 메뉴">
+        <a href="../../#work">작업</a>
+        <a href="../../#cases">기획</a>
         <a href="../../#career">경력</a>
         <a href="../../#contact">연락</a>
       </nav>
     </div>
   </header>
 
-  <main class="case-page">
+  <main id="main" class="case-page">
     <div class="container">
 
       <!-- 브레드크럼 -->
       <nav class="breadcrumb" aria-label="경로">
         <a href="../../">홈</a>
         <span class="breadcrumb-separator">/</span>
-        <a href="../../#projects">케이스</a>
+        <a href="../../#cases">케이스</a>
         <span class="breadcrumb-separator">/</span>
         <span>이 사이트를 만든 방식</span>
       </nav>
@@ -71,7 +75,7 @@
           </div>
           <h2 class="stage-title">AI는 빠르지만, 스스로 '통과'라고 한 결과에도 틀린 곳이 남습니다.</h2>
           <div class="stage-content">
-            <p style="color: var(--color-muted); font-size: 0.95rem;">
+            <p class="stage-sub">
               제작 AI가 '모든 기준 통과'라고 보고한 결과에서도 자료에 없는 인과, 확인할 수 없는 숫자, 휴대폰 화면에서 옆으로 넘치는 레이아웃이 나왔습니다.
             </p>
           </div>
@@ -202,13 +206,13 @@
             </div>
 
             <!-- cases 4개 펼침 카드 -->
-            <h3 class="cases-section-title">검수에서 잡아낸 사례 4건</h3>
+            <h3 class="cases-section-title">문제를 찾아 고친 사례 4건</h3>
             <div class="trouble-cases-list">
 
               <details class="trouble-case-card">
                 <summary class="trouble-case-summary">
                   <div class="trouble-summary-left">
-                    <span class="trouble-case-task">T01 사이트 뼈대</span>
+                    <span class="trouble-case-task">사이트 뼈대</span>
                     <span class="trouble-case-title">근거 없는 문장 9건을 잡아냈습니다</span>
                   </div>
                   <span class="trouble-toggle-icon" aria-hidden="true">&#9662;</span>
@@ -217,7 +221,7 @@
                   <div class="trouble-cols-grid">
                     <div class="trouble-col">
                       <span class="trouble-col-header">무슨 일이 있었나</span>
-                      <p class="trouble-col-text">제작 보고서는 '모든 수치와 문장은 근거와 일치 ✅'였지만, 검수해 보니 자료에 없는 인과(&quot;공구 36억이 성장을 견인&quot;), 확인할 수 없는 숫자(&quot;검증된 도구 6종&quot;), 지어낸 설명 문단 등 9건이 나왔습니다.</p>
+                      <p class="trouble-col-text">제작 보고서는 '모든 수치와 문장은 근거와 일치'였지만, 검수해 보니 자료에 없는 인과(&quot;공구 36억이 성장을 견인&quot;), 확인할 수 없는 숫자(&quot;검증된 도구 6종&quot;), 지어낸 설명 문단 등 9건이 나왔습니다.</p>
                     </div>
                     <div class="trouble-col">
                       <span class="trouble-col-header">어떻게 지시했나</span>
@@ -234,8 +238,8 @@
               <details class="trouble-case-card">
                 <summary class="trouble-case-summary">
                   <div class="trouble-summary-left">
-                    <span class="trouble-case-task">T02 체험형 데모</span>
-                    <span class="trouble-case-title">'가로 스크롤 없음 ✅'을 직접 재서 뒤집었습니다</span>
+                    <span class="trouble-case-task">체험형 데모</span>
+                    <span class="trouble-case-title">'가로 스크롤 없음' 보고를 직접 재서 뒤집었습니다</span>
                   </div>
                   <span class="trouble-toggle-icon" aria-hidden="true">&#9662;</span>
                 </summary>
@@ -260,7 +264,7 @@
               <details class="trouble-case-card">
                 <summary class="trouble-case-summary">
                   <div class="trouble-summary-left">
-                    <span class="trouble-case-task">T02a 데모 데이터 (Claude 직접)</span>
+                    <span class="trouble-case-task">데모 데이터</span>
                     <span class="trouble-case-title">공개하면 안 되는 샘플 데이터를 먼저 걸렀습니다</span>
                   </div>
                   <span class="trouble-toggle-icon" aria-hidden="true">&#9662;</span>
@@ -326,27 +330,34 @@
             </p>
             <div class="experience-actions-group">
               <a href="../../" class="btn btn-primary">
-                메인으로 이동 &rarr;
+                메인으로
               </a>
               <a href="../influencer/" class="btn btn-secondary">
-                인플루언서 공구 후보 선별 &rarr;
+                인플루언서 케이스
               </a>
               <a href="../sj-rank/" class="btn btn-secondary">
-                SJ RANK 케이스 &rarr;
+                SJ RANK 케이스
               </a>
             </div>
           </div>
         </section>
 
       </div>
+
+      <nav class="case-next" aria-label="다음 케이스">
+        <a href="../influencer/">
+          <span class="case-next-label">다음 케이스</span>
+          <span class="case-next-title">인플루언서 공구 후보 선별</span>
+        </a>
+      </nav>
     </div>
   </main>
 
   <!-- 푸터 -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-copy">&copy; 2026 윤성조.</div>
-      <div class="footer-contact">연락처: <strong><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></strong></div>
+      <div class="footer-copy">&copy; 2026 윤성조</div>
+      <div class="footer-contact"><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></div>
     </div>
   </footer>
 

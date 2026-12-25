@@ -3,46 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SJ RANK | 케이스 스터디</title>
-  <meta name="description" content="진단에서 끝내지 않고 90일 실행 플랜과 우선순위까지 제시하는 B2B SEO 대시보드">
+  <title>검색 유입 진단 SJ RANK | 윤성조</title>
+  <meta name="description" content="점검 결과를 나열하는 대신 무엇부터 할지 90일 실행 플랜으로 정리하는 검색 유입 진단 도구입니다.">
+  <link rel="canonical" href="https://seongjoyoun-portfolio.vercel.app/cases/sj-rank/">
   <meta name="theme-color" content="#FBFBFA">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
 
   <!-- og:start -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="윤성조 포트폴리오">
-  <meta property="og:title" content="SJ RANK | 케이스 스터디">
-  <meta property="og:description" content="진단에서 끝내지 않고 90일 실행 플랜과 우선순위까지 제시하는 B2B SEO 대시보드">
+  <meta property="og:title" content="검색 유입 진단 SJ RANK | 윤성조">
+  <meta property="og:description" content="점검 결과를 나열하는 대신 무엇부터 할지 90일 실행 플랜으로 정리하는 검색 유입 진단 도구입니다.">
   <meta property="og:url" content="https://seongjoyoun-portfolio.vercel.app/cases/sj-rank/">
-  <meta property="og:image" content="https://seongjoyoun-portfolio.vercel.app/assets/og.png">
+  <meta property="og:image" content="https://seongjoyoun-portfolio.vercel.app/assets/og/sj-rank.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <!-- og:end -->
 </head>
 <body>
+  <a href="#main" class="skip-link">본문으로 바로가기</a>
 
   <!-- 공통 헤더 -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="../../" class="site-logo">윤성조</a>
-      <nav class="site-nav">
-        <a href="../../#projects">프로젝트 목록</a>
-        <a href="../../demos/sj-rank/">체험 데모</a>
+      <nav class="site-nav" aria-label="주 메뉴">
+        <a href="../../#work">작업</a>
+        <a href="../../#cases">기획</a>
+        <a href="../../#career">경력</a>
+        <a href="../../#contact">연락</a>
       </nav>
     </div>
   </header>
 
-  <main class="case-page">
+  <main id="main" class="case-page">
     <div class="container">
 
       <!-- 브레드크럼 -->
       <nav class="breadcrumb" aria-label="경로">
         <a href="../../">홈</a>
         <span class="breadcrumb-separator">/</span>
-        <a href="../../#projects">케이스</a>
+        <a href="../../#cases">케이스</a>
         <span class="breadcrumb-separator">/</span>
         <span>SJ RANK</span>
       </nav>
@@ -52,11 +57,24 @@
         <div class="case-meta">
           <span class="badge badge-prototype">프로토타입</span>
         </div>
-        <h1 class="case-title">SJ RANK</h1>
+        <h1 class="case-title">검색 유입 진단 SJ RANK</h1>
         <p class="case-lead">
-          검색 유입 진단 도구입니다. 점검 결과를 나열하는 대신 무엇부터 할지 90일 실행 플랜으로 정리합니다.
+          점검 결과를 나열하는 대신 무엇부터 할지 90일 실행 플랜으로 정리합니다.
         </p>
+        <div class="case-actions">
+          <a href="../../demos/sj-rank/" class="btn btn-primary">화면 둘러보기</a>
+        </div>
       </header>
+
+      <!-- 시연 영상: 실제 프로그램을 자동 조작해 녹화 (데모 데이터) -->
+      <figure class="case-visual">
+        <div class="case-visual-frame case-visual-frame--video">
+          <video controls playsinline preload="none" width="1280" height="800" poster="../../assets/video/sj-rank/poster.webp" aria-label="SJ RANK 시연 영상 44초">
+            <source src="../../assets/video/sj-rank/walkthrough.mp4" type="video/mp4">
+          </video>
+        </div>
+        <figcaption>시연 영상 44초. 실행 플랜, 대시보드, 사이트 감사, 키워드, 순위 추적 순서입니다. 실제 프로그램 화면을 녹화했고, 수치는 가상 쇼핑몰 데모 데이터입니다.</figcaption>
+      </figure>
 
       <!-- 5단 고정 구조 (SPEC 3-3 & GEMINI.md) -->
       <div class="case-stages">
@@ -86,7 +104,7 @@
             <p>
               우선순위는 <strong class="stage-highlight">효과×심각도÷작업량</strong>으로 매기고, Google과 Naver를 함께 봅니다.
             </p>
-            <p style="color: var(--color-muted); font-size: 0.95rem;">
+            <p class="stage-sub">
               이미 4~20위에 있는 키워드는 조금만 손봐도 1페이지에 들어갈 수 있어 먼저 고릅니다. 그다음 할 일을 주차별 체크리스트로 묶어 90일 플랜을 만듭니다.
             </p>
           </div>
@@ -126,33 +144,28 @@
               </li>
             </ul>
 
-            <!-- 진단 다음까지 3개 카드 -->
-            <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border);">
-              <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text); margin-bottom: 1rem;">진단 다음까지</h3>
-              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;">
-                <div style="background-color: var(--color-bg); border: 1px solid var(--color-border); border-radius: 6px; padding: 1.25rem;">
-                  <div style="font-size: 1rem; font-weight: 700; color: var(--color-text); margin-bottom: 0.4rem;">AI 전략·글 기획서·초안</div>
-                  <p style="font-size: 0.925rem; line-height: 1.6; color: var(--color-muted); margin: 0;">진단 결과로 우선순위와 새 글 주제를 만들고, 기획서와 초안까지 작성. 무료 등급 AI, 유료 AI, 키 없이 쓰는 복사 모드 중 선택</p>
+            <!-- 진단 다음까지 -->
+            <div class="sub-block">
+              <h3 class="sub-title">진단 다음까지</h3>
+              <div class="sub-grid">
+                <div>
+                  <h4 class="sub-item-title">AI 전략·글 기획서·초안</h4>
+                  <p class="sub-item-desc">진단 결과로 우선순위와 새 글 주제를 만들고, 기획서와 초안까지 씁니다. 무료 등급 AI, 유료 AI, 키 없이 쓰는 복사 모드 중에서 고릅니다.</p>
                 </div>
-                <div style="background-color: var(--color-bg); border: 1px solid var(--color-border); border-radius: 6px; padding: 1.25rem;">
-                  <div style="font-size: 1rem; font-weight: 700; color: var(--color-text); margin-bottom: 0.4rem;">발행 전 자동 검수</div>
-                  <p style="font-size: 0.925rem; line-height: 1.6; color: var(--color-muted); margin: 0;">의약품 오인 표현·확인 안 된 내용은 차단, 기능성·최상급 표현은 주의. 라벨 문장 70개로 잰 재현율 98%·정상 문장 차단 0건 (처음 보는 문장에서는 더 낮음)</p>
+                <div>
+                  <h4 class="sub-item-title">발행 전 자동 검수</h4>
+                  <p class="sub-item-desc">의약품으로 오인될 표현과 확인 안 된 내용은 막고, 기능성·최상급 표현은 주의로 알립니다. 라벨 문장 70개에서는 재현율 98%, 정상 문장 차단 0건이었습니다. 처음 보는 문장은 10개 중 3개만 잡아 더 보완해야 합니다.</p>
                 </div>
-                <div style="background-color: var(--color-bg); border: 1px solid var(--color-border); border-radius: 6px; padding: 1.25rem;">
-                  <div style="font-size: 1rem; font-weight: 700; color: var(--color-text); margin-bottom: 0.4rem;">채널 변환과 자사 블로그 발행</div>
-                  <p style="font-size: 0.925rem; line-height: 1.6; color: var(--color-muted); margin: 0;">네이버·Threads·인스타 카드뉴스로 변환, 승인된 글은 자사 블로그에 예약 발행하고 검색엔진에 색인 요청</p>
+                <div>
+                  <h4 class="sub-item-title">채널 변환과 자사 블로그 발행</h4>
+                  <p class="sub-item-desc">네이버·Threads·인스타 카드뉴스로 바꾸고, 승인된 글은 자사 블로그에 예약 발행한 뒤 검색엔진에 색인을 요청합니다.</p>
+                </div>
+                <div>
+                  <h4 class="sub-item-title">사업 흐름 설계 (RankSeed)</h4>
+                  <p class="sub-item-desc">무료 진단을 요금제와 결제로 잇는 흐름을 따로 설계했습니다. 공개 서비스의 흐름만 참고하고 이름·디자인·문구는 새로 썼습니다.</p>
                 </div>
               </div>
             </div>
-
-            <!-- RankSeed 한 단락 -->
-            <div style="margin-top: 1.5rem; padding: 1.25rem; background-color: var(--color-bg); border: 1px solid var(--color-border); border-radius: 6px;">
-              <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--color-text); margin-bottom: 0.35rem;">사업 흐름 설계 (RankSeed)</h4>
-              <p style="font-size: 0.925rem; line-height: 1.6; color: var(--color-muted); margin: 0;">
-                무료 진단을 요금제·결제로 잇는 사업 흐름 설계 (공개 서비스의 흐름만 참고, 이름·디자인·문구는 새로 작성).
-              </p>
-            </div>
-
           </div>
         </section>
 
@@ -173,24 +186,9 @@
                 <div class="result-stat-label">실행 플랜 · 대시보드 · 감사 · 키워드 · 순위 추적</div>
               </div>
               <div class="result-stat-box">
-                <div class="result-stat-num" style="font-size: 1.35rem; padding-top: 0.35rem;">프로토타입</div>
-                <div class="result-stat-label">실사용 수치 없음 (가상 쇼핑몰 데모 검증)</div>
+                <div class="result-stat-num">약 $0.04</div>
+                <div class="result-stat-label">DataForSEO 진단 1회 비용 (직접 크롤링은 무료)</div>
               </div>
-              <div class="result-stat-box">
-                <div class="result-stat-num">1회 약 $0.04</div>
-                <div class="result-stat-label">직접 크롤링 무료 + DataForSEO 진단</div>
-              </div>
-            </div>
-
-            <!-- 시연 영상: 실제 프로그램을 자동 조작해 녹화 (데모 데이터) -->
-            <div style="margin-top: 2rem;">
-              <p style="font-size: 0.95rem; font-weight: 600; color: var(--color-text); margin-bottom: 0.75rem;">시연 영상 44초 · 실행 플랜 → 대시보드 → 사이트 감사 → 키워드 → 순위 추적</p>
-              <div style="border: 1px solid var(--color-border); border-radius: 8px; overflow: hidden; background-color: var(--color-card-bg);">
-                <video controls playsinline preload="none" poster="../../assets/video/sj-rank/poster.webp" style="width: 100%; height: auto; display: block;">
-                  <source src="../../assets/video/sj-rank/walkthrough.mp4" type="video/mp4">
-                </video>
-              </div>
-              <p style="font-size: 0.85rem; color: var(--color-muted); margin-top: 0.5rem;">실제 프로그램 화면을 녹화했습니다. 수치는 가상 쇼핑몰 데모 데이터입니다.</p>
             </div>
 
           </div>
@@ -209,21 +207,28 @@
             </p>
             <div class="demo-action-box">
               <a href="../../demos/sj-rank/" class="btn btn-primary">
-                데모 열기 &rarr;
+                화면 둘러보기
               </a>
             </div>
           </div>
         </section>
 
       </div>
+
+      <nav class="case-next" aria-label="다음 케이스">
+        <a href="../shortform/">
+          <span class="case-next-label">다음 케이스</span>
+          <span class="case-next-title">AI 제품 광고 영상</span>
+        </a>
+      </nav>
     </div>
   </main>
 
   <!-- 푸터 -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-copy">&copy; 2026 윤성조.</div>
-      <div class="footer-contact">연락처: <strong><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></strong></div>
+      <div class="footer-copy">&copy; 2026 윤성조</div>
+      <div class="footer-contact"><a href="mailto:ganziskin@gmail.com">ganziskin@gmail.com</a></div>
     </div>
   </footer>
 

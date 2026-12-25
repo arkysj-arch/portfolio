@@ -26,7 +26,7 @@
   {
     "id": "shortform",
     "title": "AI 제품 광고 영상",
-    "summary": "원작을 베끼지 않고 컷·자막·사운드 구조만 학습해 A/B 테스트 소재를 제작하는 생성기",
+    "summary": "AI 제품 광고 4편과 패션 필름 1편. 영상마다 어떻게 만들었고 무엇을 판단했는지 기록했습니다.",
     "badge": "프로토타입",
     "link": "cases/shortform/",
     "ready": true
