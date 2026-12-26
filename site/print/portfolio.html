@@ -128,9 +128,11 @@
     /* 작업 */
     .works {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
       gap: 14px 16px;
     }
+    .works article { grid-column: span 2; }
+    .works article:nth-child(-n+2) { grid-column: span 3; }
     .work-img {
       width: 100%;
       display: block;
@@ -298,6 +300,13 @@
             <p class="work-desc">입은 옷의 원단이 그대로 풍경이 되는 45초 패션 필름. 겨울 소재 다섯 가지로 다섯 개의 세계를 만들었습니다.</p>
             <a class="work-link" href="https://seongjoyoun-portfolio.vercel.app/cases/shortform/#inside-winter">영상 보기</a>
             <p class="work-note">가상의 옷과 AI 모델로 만든 포트폴리오용 작업입니다.</p>
+          </article>
+          <article>
+            <img class="work-img" style="object-position: center 10%" src="../assets/video/shortform/sj-coffee-poster.webp" alt="커피잔에서 솟아오르는 커피 고래">
+            <h3 class="work-name">SJ커피, 커피 고래</h3>
+            <p class="work-desc">커피 고래가 잔에서 솟아오르는 브랜드 광고. 영상 생성 AI를 쓰지 않고, 코드로 만든 3D 장면으로 채웠습니다.</p>
+            <a class="work-link" href="https://seongjoyoun-portfolio.vercel.app/cases/shortform/#sj-coffee">영상 보기</a>
+            <p class="work-note">가상 브랜드로 만든 포트폴리오용 작업입니다.</p>
           </article>
           <article>
             <img class="work-img" style="object-position: center top" src="../assets/video/fable/poster.webp" alt="3D 단편 애니메이션 타이틀 화면">
